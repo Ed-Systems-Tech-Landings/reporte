@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Listening · Galletas Bolivia · Reporte</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  .chart { width: 100%; height: 320px; }
+  .chart-tall { width: 100%; height: 420px; }
+  .kpi-num { font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+  .narrative p { margin-bottom: 0.75rem; line-height: 1.65; }
+  .narrative ul { list-style: disc; padding-left: 1.25rem; margin-bottom: 0.75rem; }
+  .narrative ul li { margin-bottom: 0.35rem; line-height: 1.55; }
+  .pill { display:inline-block; padding: 2px 8px; border-radius: 9999px; font-size: 0.72rem; font-weight: 500; }
+  .scrollbar-thin::-webkit-scrollbar { height: 6px; width: 6px; }
+  .scrollbar-thin::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+  details summary { cursor: pointer; }
+  @media print {
+    .no-print { display: none !important; }
+    body { background: white; }
+    section { page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+<!-- ========================= NAV ========================= -->
+<nav class="no-print sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+  <div class="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
+    <div class="font-semibold text-slate-900">Galletas BO · Social Listening</div>
+    <div class="hidden md:flex gap-4 text-sm text-slate-600">
+      <a href="#summary" class="hover:text-slate-900">Resumen</a>
+      <a href="#methodology" class="hover:text-slate-900">Método</a>
+      <a href="#category" class="hover:text-slate-900">Categoría</a>
+      <a href="#benchmark" class="hover:text-slate-900">Benchmark</a>
+      <a href="#voc" class="hover:text-slate-900">Voz cliente</a>
+      <a href="#content" class="hover:text-slate-900">Contenido</a>
+      <a href="#creators" class="hover:text-slate-900">Creators</a>
+      <a href="#cx" class="hover:text-slate-900">CX</a>
+      <a href="#conclusions" class="hover:text-slate-900">Conclusiones</a>
+    </div>
+    <button onclick="window.print()" class="text-sm bg-slate-900 text-white px-3 py-1.5 rounded hover:bg-slate-700">Imprimir / PDF</button>
+  </div>
+</nav>
+
+<main class="max-w-6xl mx-auto px-6 py-10">
+
+<!-- ========================= COVER ========================= -->
+<header class="mb-12">
+  <div class="text-xs uppercase tracking-widest text-amber-700 font-semibold mb-2">Reporte de Social Listening</div>
+  <h1 class="text-4xl md:text-5xl font-bold text-slate-900 leading-tight">Categoría <span class="text-amber-700">Galletas</span> en Bolivia</h1>
+  <p class="text-lg text-slate-600 mt-3">Análisis comparativo de Mabel's vs Día y panorama orgánico de la categoría — 600 publicaciones y 600 comentarios analizados con enriquecimiento IA.</p>
+  <div class="mt-6 flex flex-wrap gap-2 text-xs">
+    <span class="pill bg-slate-200 text-slate-700">3 contextos</span>
+    <span class="pill bg-slate-200 text-slate-700">3 plataformas (IG · FB · TT)</span>
+    <span class="pill bg-slate-200 text-slate-700">Framework de 3 lentes</span>
+    <span class="pill bg-amber-100 text-amber-800">Datos ficticios — pipeline de validación</span>
+  </div>
+  <div class="mt-3 text-xs text-slate-500" id="generated-at"></div>
+</header>
+
+<!-- ========================= EXECUTIVE SUMMARY ========================= -->
+<section id="summary" class="mb-14">
+  <h2 class="text-2xl font-bold text-slate-900 mb-5">1. Resumen Ejecutivo</h2>
+
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <div class="text-xs uppercase tracking-wide text-slate-500">Posts analizados</div>
+      <div class="kpi-num text-3xl font-bold mt-1" id="kpi-total-posts">—</div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <div class="text-xs uppercase tracking-wide text-slate-500">Comentarios</div>
+      <div class="kpi-num text-3xl font-bold mt-1" id="kpi-total-comments">—</div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <div class="text-xs uppercase tracking-wide text-slate-500">Reach total estimado</div>
+      <div class="kpi-num text-3xl font-bold mt-1" id="kpi-total-reach">—</div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <div class="text-xs uppercase tracking-wide text-slate-500">Engagement total</div>
+      <div class="kpi-num text-3xl font-bold mt-1" id="kpi-total-eng">—</div>
+    </div>
+  </div>
+
+  <div class="bg-white rounded-xl border border-slate-200 p-6 narrative">
+    <h3 class="font-semibold text-slate-900 mb-3">Hallazgos clave</h3>
+    <ul id="key-findings"></ul>
+  </div>
+</section>
+
+<!-- ========================= METHODOLOGY ========================= -->
+<section id="methodology" class="mb-14">
+  <h2 class="text-2xl font-bold text-slate-900 mb-5">2. Metodología — Framework de 3 Lentes</h2>
+  <div class="grid md:grid-cols-3 gap-4">
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <div class="text-amber-700 font-semibold text-sm mb-1">Lente 1</div>
+      <div class="font-semibold text-slate-900 mb-2">Eficiencia</div>
+      <p class="text-sm text-slate-600">Engagement rate, share rate, save rate, comment rate. Mide qué tan bien una cuenta convierte a su audiencia. Solo comparable dentro del mismo tier.</p>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <div class="text-amber-700 font-semibold text-sm mb-1">Lente 2</div>
+      <div class="font-semibold text-slate-900 mb-2">Alcance absoluto</div>
+      <p class="text-sm text-slate-600">Reach estimado, engagement total, play count. Mide el impacto bruto en el mercado. No comparable directamente entre tamaños de cuenta.</p>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <div class="text-amber-700 font-semibold text-sm mb-1">Lente 3</div>
+      <div class="font-semibold text-slate-900 mb-2">Eficiencia ajustada</div>
+      <p class="text-sm text-slate-600">Z-score del ER por tier y efficiency_score. Resuelve el sesgo de comparar cuentas grandes vs pequeñas. Es la métrica preferida cross-tier.</p>
+    </div>
+  </div>
+  <div class="mt-4 bg-amber-50 border border-amber-200 rounded-xl p-4 text-sm text-amber-900">
+    <strong>Importante:</strong> los tiers son <em>nano</em> (&lt;5K seguidores), <em>micro</em> (5-30K), <em>macro</em> (30-200K), <em>mega</em> (&gt;200K). Las marcas tienen distribuciones de tier asimétricas — Mabel's no tiene cuentas nano (consolidada con grandes); Día concentra macro pero tiene solo 1 mega. Por eso usamos Z-score (Lente 3) para comparaciones cross-tier.
+  </div>
+</section>
+
+<!-- ========================= CATEGORY ========================= -->
+<section id="category" class="mb-14">
+  <h2 class="text-2xl font-bold text-slate-900 mb-2">3. Panorama de Categoría — keyword "galletas"</h2>
+  <p class="text-slate-600 mb-5">Conversación orgánica de la audiencia boliviana sobre galletas, sin filtrar por marca. Útil para entender el interés general y el contexto de consumo.</p>
+
+  <div class="grid md:grid-cols-2 gap-6 mb-6">
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Distribución por plataforma</h4>
+      <div id="chart-cat-platform" class="chart"></div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Sentiment (posts)</h4>
+      <div id="chart-cat-sentiment" class="chart"></div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Tipos de creador</h4>
+      <div id="chart-cat-creator" class="chart"></div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Top temas (posts)</h4>
+      <div id="chart-cat-topics" class="chart"></div>
+    </div>
+  </div>
+
+  <div class="bg-white rounded-xl border border-slate-200 p-6 narrative" id="cat-narrative"></div>
+</section>
+
+<!-- ========================= BENCHMARK ========================= -->
+<section id="benchmark" class="mb-14">
+  <h2 class="text-2xl font-bold text-slate-900 mb-2">4. Benchmark Competitivo · Mabel's vs Día</h2>
+  <p class="text-slate-600 mb-5">Comparación directa entre las dos marcas con presencia más relevante en redes sociales bolivianas. Mabel's es líder de mercado (~60% market share) y Día es el segundo competidor.</p>
+
+  <!-- Comparison table -->
+  <div class="bg-white rounded-xl border border-slate-200 overflow-hidden mb-6">
+    <table class="w-full text-sm">
+      <thead class="bg-slate-100 text-slate-700">
+        <tr>
+          <th class="text-left px-4 py-3">Métrica</th>
+          <th class="text-right px-4 py-3">Mabel's</th>
+          <th class="text-right px-4 py-3">Día</th>
+          <th class="text-right px-4 py-3">Diferencia</th>
+        </tr>
+      </thead>
+      <tbody id="benchmark-table" class="divide-y divide-slate-100"></tbody>
+    </table>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-6 mb-6">
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Engagement total y reach</h4>
+      <div id="chart-bench-eng" class="chart"></div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Engagement Rate mediano por tier</h4>
+      <div id="chart-bench-er-tier" class="chart"></div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Sentiment (posts)</h4>
+      <div id="chart-bench-sentiment" class="chart"></div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Distribución de tier de cuenta</h4>
+      <div id="chart-bench-tier" class="chart"></div>
+    </div>
+  </div>
+
+  <div class="bg-white rounded-xl border border-slate-200 p-6 narrative" id="bench-narrative"></div>
+</section>
+
+<!-- ========================= VOC ========================= -->
+<section id="voc" class="mb-14">
+  <h2 class="text-2xl font-bold text-slate-900 mb-2">5. Voz del Cliente</h2>
+  <p class="text-slate-600 mb-5">Qué dice la audiencia en los comentarios — sentiment, temas, intención de compra, quejas, menciones cruzadas a competidores.</p>
+
+  <div class="grid md:grid-cols-3 gap-4 mb-6">
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Mabel's · Top temas</h4>
+      <div id="chart-voc-topics-mabels" class="chart"></div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Día · Top temas</h4>
+      <div id="chart-voc-topics-dia" class="chart"></div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Galletas (genérico) · Top temas</h4>
+      <div id="chart-voc-topics-galletas" class="chart"></div>
+    </div>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-6 mb-6">
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Sentiment de comentarios por marca</h4>
+      <div id="chart-voc-sentiment" class="chart"></div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Indicadores conversacionales (% de comentarios)</h4>
+      <div id="chart-voc-flags" class="chart"></div>
+    </div>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-6 mb-6">
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-3">Comentarios con mayor intención de compra <span class="pill bg-emerald-100 text-emerald-800 ml-1">Mabel's</span></h4>
+      <div id="list-intent-mabels" class="space-y-3 max-h-80 overflow-y-auto scrollbar-thin pr-2"></div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-3">Comentarios con mayor intención de compra <span class="pill bg-rose-100 text-rose-800 ml-1">Día</span></h4>
+      <div id="list-intent-dia" class="space-y-3 max-h-80 overflow-y-auto scrollbar-thin pr-2"></div>
+    </div>
+  </div>
+
+  <div class="bg-white rounded-xl border border-slate-200 p-6 narrative" id="voc-narrative"></div>
+</section>
+
+<!-- ========================= CONTENT PERFORMANCE ========================= -->
+<section id="content" class="mb-14">
+  <h2 class="text-2xl font-bold text-slate-900 mb-2">6. Performance de Contenido</h2>
+  <p class="text-slate-600 mb-5">Qué tipo de contenido genera más engagement — formato, escena, emoción, paid vs orgánico, momento de publicación.</p>
+
+  <div class="mb-4">
+    <label class="text-sm text-slate-600 mr-2">Contexto:</label>
+    <select id="content-context" class="border border-slate-300 rounded px-2 py-1 text-sm">
+      <option value="mabels">Mabel's</option>
+      <option value="dia">Día</option>
+      <option value="galletas">Galletas (genérico)</option>
+    </select>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-6 mb-6">
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Engagement medio por tipo de escena (IA)</h4>
+      <div id="chart-content-scene" class="chart"></div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Engagement medio por emoción dominante</h4>
+      <div id="chart-content-emotion" class="chart"></div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Engagement medio por tipo de creador</h4>
+      <div id="chart-content-creator" class="chart"></div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Paid vs Orgánico</h4>
+      <div id="chart-content-paid" class="chart"></div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Engagement promedio por hora del día</h4>
+      <div id="chart-content-hour" class="chart"></div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Engagement promedio por día de la semana</h4>
+      <div id="chart-content-dow" class="chart"></div>
+    </div>
+  </div>
+
+  <div class="bg-white rounded-xl border border-slate-200 p-5 mb-6">
+    <h4 class="font-semibold text-slate-900 mb-3">Top 10 publicaciones por engagement</h4>
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm">
+        <thead class="bg-slate-50 text-slate-600 text-left">
+          <tr>
+            <th class="px-3 py-2">#</th>
+            <th class="px-3 py-2">Username</th>
+            <th class="px-3 py-2">Plat.</th>
+            <th class="px-3 py-2">Tipo</th>
+            <th class="px-3 py-2 text-right">Likes</th>
+            <th class="px-3 py-2 text-right">Eng</th>
+            <th class="px-3 py-2 text-right">ER</th>
+            <th class="px-3 py-2">Tema</th>
+            <th class="px-3 py-2">Escena</th>
+          </tr>
+        </thead>
+        <tbody id="top-posts-table" class="divide-y divide-slate-100"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="bg-white rounded-xl border border-slate-200 p-6 narrative" id="content-narrative"></div>
+</section>
+
+<!-- ========================= CREATORS ========================= -->
+<section id="creators" class="mb-14">
+  <h2 class="text-2xl font-bold text-slate-900 mb-2">7. Top Creators · Lente 3 (eficiencia ajustada)</h2>
+  <p class="text-slate-600 mb-5">Ranking por <code class="bg-slate-100 px-1 rounded text-xs">efficiency_score</code> (combina Z-score por tier × log del reach). Permite comparar creators de tamaños distintos sin sesgo.</p>
+
+  <div class="mb-4">
+    <label class="text-sm text-slate-600 mr-2">Contexto:</label>
+    <select id="creators-context" class="border border-slate-300 rounded px-2 py-1 text-sm">
+      <option value="mabels">Mabel's</option>
+      <option value="dia">Día</option>
+      <option value="galletas">Galletas (genérico)</option>
+    </select>
+  </div>
+
+  <div class="bg-white rounded-xl border border-slate-200 p-5">
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm">
+        <thead class="bg-slate-50 text-slate-600 text-left">
+          <tr>
+            <th class="px-3 py-2">#</th>
+            <th class="px-3 py-2">Username</th>
+            <th class="px-3 py-2">Tier</th>
+            <th class="px-3 py-2">Tipo</th>
+            <th class="px-3 py-2 text-right">Followers</th>
+            <th class="px-3 py-2 text-right">Posts</th>
+            <th class="px-3 py-2 text-right">Eng total</th>
+            <th class="px-3 py-2 text-right">ER medio</th>
+            <th class="px-3 py-2 text-right">Z-score</th>
+            <th class="px-3 py-2 text-right">Eff. score</th>
+          </tr>
+        </thead>
+        <tbody id="creators-table" class="divide-y divide-slate-100"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= CX ========================= -->
+<section id="cx" class="mb-14">
+  <h2 class="text-2xl font-bold text-slate-900 mb-2">8. CX & Alertas Operativas</h2>
+  <p class="text-slate-600 mb-5">Quejas, ventana de community management, y temas de fricción que requieren respuesta operativa.</p>
+
+  <div class="grid md:grid-cols-2 gap-6 mb-6">
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Distribución del tiempo de respuesta de la audiencia</h4>
+      <div id="chart-cx-response" class="chart"></div>
+      <p class="text-xs text-slate-500 mt-2">Horas entre la publicación del post y el comentario. Buckets cortos = ventana caliente de CM.</p>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-2">Temas de las quejas explícitas (complaint_flag)</h4>
+      <div id="chart-cx-complaint-topics" class="chart"></div>
+    </div>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-6 mb-6">
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-3">Quejas más visibles <span class="pill bg-rose-100 text-rose-800 ml-1">Mabel's</span></h4>
+      <div id="list-complaints-mabels" class="space-y-3 max-h-96 overflow-y-auto scrollbar-thin pr-2"></div>
+    </div>
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <h4 class="font-semibold text-slate-900 mb-3">Quejas más visibles <span class="pill bg-rose-100 text-rose-800 ml-1">Día</span></h4>
+      <div id="list-complaints-dia" class="space-y-3 max-h-96 overflow-y-auto scrollbar-thin pr-2"></div>
+    </div>
+  </div>
+
+  <div class="bg-white rounded-xl border border-slate-200 p-6 narrative" id="cx-narrative"></div>
+</section>
+
+<!-- ========================= CONCLUSIONS ========================= -->
+<section id="conclusions" class="mb-14">
+  <h2 class="text-2xl font-bold text-slate-900 mb-5">9. Conclusiones y Recomendaciones</h2>
+  <div class="grid md:grid-cols-2 gap-6">
+    <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-6">
+      <h4 class="font-semibold text-emerald-900 mb-3">Qué está funcionando</h4>
+      <ul class="narrative text-emerald-900 text-sm" id="conclusions-positive"></ul>
+    </div>
+    <div class="bg-rose-50 border border-rose-200 rounded-xl p-6">
+      <h4 class="font-semibold text-rose-900 mb-3">Oportunidades / fricciones</h4>
+      <ul class="narrative text-rose-900 text-sm" id="conclusions-negative"></ul>
+    </div>
+  </div>
+
+  <div class="mt-6 bg-white rounded-xl border border-slate-200 p-6">
+    <h4 class="font-semibold text-slate-900 mb-3">Recomendaciones accionables</h4>
+    <ol class="narrative list-decimal pl-5 text-sm text-slate-700 space-y-2" id="recommendations"></ol>
+  </div>
+</section>
+
+<!-- ========================= APPENDIX ========================= -->
+<section id="appendix" class="mb-14">
+  <h2 class="text-2xl font-bold text-slate-900 mb-5">Anexo Metodológico</h2>
+  <details class="bg-white rounded-xl border border-slate-200 p-5 mb-3">
+    <summary class="font-semibold text-slate-900">Origen de los datos</summary>
+    <div class="mt-3 text-sm text-slate-600 narrative">
+      <p>Dataset generado a partir de <code class="bg-slate-100 px-1 rounded text-xs">social_listening_galletas_bolivia.xlsx</code> con 8 hojas: 1 diccionario, 6 hojas de datos (3 contextos × posts/comments), 1 resumen de cobertura. Cada hoja de posts contiene 200 registros y cada hoja de comments contiene 200 registros (1.200 filas en total).</p>
+      <p><strong>Llave de unión:</strong> <code class="bg-slate-100 px-1 rounded text-xs">comentario.id_post = publicacion.id</code>. Llave alternativa: <code class="bg-slate-100 px-1 rounded text-xs">post_url</code>.</p>
+      <p><strong>Plataformas cubiertas:</strong> Instagram, Facebook, TikTok.</p>
+      <p><strong>Aviso:</strong> los datos son ficticios — generados para validar pipeline de social listening. No representan métricas reales de las marcas.</p>
+    </div>
+  </details>
+  <details class="bg-white rounded-xl border border-slate-200 p-5 mb-3">
+    <summary class="font-semibold text-slate-900">Métricas derivadas y enriquecimiento IA</summary>
+    <div class="mt-3 text-sm text-slate-600 narrative">
+      <p><strong>Métricas derivadas:</strong> engagement_rate, share_rate, save_rate, comment_rate, view_to_engagement_ratio, virality_index (ER / 0.04), reach_estimado (play_count o followers × tasa orgánica por plataforma), efficiency_score (zscore × log10(reach+1)).</p>
+      <p><strong>Enriquecimiento IA:</strong> sentiment, topic_main, ai_video_scene_type (unboxing, recipe, lifestyle, jingle_ad, ugc_review, etc.), ai_dominant_emotion (joy, nostalgia, hunger, surprise, frustration, excitement), ai_creator_type, ai_brand_visibility_score, ai_call_to_action, ai_audio_type.</p>
+      <p><strong>Comentarios:</strong> sentiment, topic_main, purchase_intent_score (0-100), complaint_flag, mentions_competitor, has_question, has_emoji, language (incluye detección de quechua y aymara), gender, response_time_hours.</p>
+    </div>
+  </details>
+  <details class="bg-white rounded-xl border border-slate-200 p-5">
+    <summary class="font-semibold text-slate-900">Notas sobre tiers y comparabilidad</summary>
+    <div class="mt-3 text-sm text-slate-600 narrative">
+      <p>Las marcas tienen distribuciones de tier asimétricas: Mabel's no tiene posts nano (es marca consolidada con cuentas grandes); Día tiene 99 macro pero solo 1 mega. Esto refleja la realidad de mercado — las comparaciones cross-tier deben hacerse con Z-score (Lente 3) y no con ER absoluto (Lente 1).</p>
+    </div>
+  </details>
+</section>
+
+<footer class="mt-16 pt-8 border-t border-slate-200 text-xs text-slate-500">
+  <p>Reporte generado a partir de <code class="bg-slate-100 px-1 rounded">data.json</code> · Pipeline: Excel → <code class="bg-slate-100 px-1 rounded">extractor.py</code> → JSON → HTML. Para regenerar tras cambiar el Excel: <code class="bg-slate-100 px-1 rounded">python extractor.py</code></p>
+</footer>
+
+</main>
+
+<script>
+// ============================================================
+// HELPERS
+// ============================================================
+const fmtInt = n => new Intl.NumberFormat('es-BO').format(n);
+const fmtPct = (n, d=1) => (n*100).toFixed(d) + '%';
+const fmtFloat = (n, d=2) => Number(n).toFixed(d);
+
+const COLORS = {
+  mabels: '#0ea5e9',   // sky-500
+  dia: '#f43f5e',      // rose-500
+  galletas: '#f59e0b', // amber-500
+  positive: '#10b981',
+  neutral: '#94a3b8',
+  negative: '#ef4444',
+  primary: '#1e293b',
+};
+
+const CTX_COLOR = { mabels: COLORS.mabels, dia: COLORS.dia, galletas: COLORS.galletas };
+const CTX_LABEL = { mabels: "Mabel's", dia: "Día", galletas: "Galletas (genérico)" };
+
+const SENT_COLOR = { POSITIVE: COLORS.positive, NEUTRAL: COLORS.neutral, NEGATIVE: COLORS.negative };
+
+function makeChart(elId, option) {
+  const el = document.getElementById(elId);
+  if (!el) return null;
+  const c = echarts.init(el);
+  c.setOption(option);
+  window.addEventListener('resize', () => c.resize());
+  return c;
+}
+
+function donutOption(data, colorMap) {
+  return {
+    tooltip: { trigger: 'item', formatter: '{b}: <b>{c}</b> ({d}%)' },
+    legend: { bottom: 0, textStyle: { fontSize: 11 } },
+    series: [{
+      type: 'pie',
+      radius: ['45%', '70%'],
+      avoidLabelOverlap: true,
+      itemStyle: { borderRadius: 4, borderColor: '#fff', borderWidth: 2 },
+      label: { show: false },
+      data: data.map(d => ({
+        name: d.name, value: d.value,
+        itemStyle: colorMap && colorMap[d.name] ? { color: colorMap[d.name] } : undefined
+      })),
+    }]
+  };
+}
+
+function barOption(categories, values, color, opts={}) {
+  return {
+    tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
+    grid: { left: '3%', right: '4%', bottom: '6%', top: '6%', containLabel: true },
+    xAxis: { type: opts.horizontal ? 'value' : 'category', data: opts.horizontal ? null : categories, axisLabel: { fontSize: 10, rotate: opts.rotate||0 } },
+    yAxis: { type: opts.horizontal ? 'category' : 'value', data: opts.horizontal ? categories : null, axisLabel: { fontSize: 10 }, inverse: opts.horizontal },
+    series: [{
+      type: 'bar',
+      data: values,
+      itemStyle: { color: color || COLORS.primary, borderRadius: opts.horizontal ? [0,4,4,0] : [4,4,0,0] },
+      label: opts.showLabel ? { show: true, position: opts.horizontal ? 'right' : 'top', fontSize: 10, formatter: opts.labelFmt || '{c}' } : undefined,
+    }]
+  };
+}
+
+// ============================================================
+// LOAD DATA & RENDER
+// ============================================================
+let DATA = null;
+
+async function loadData() {
+  try {
+    const r = await fetch('data.json');
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    DATA = await r.json();
+  } catch (e) {
+    document.body.innerHTML = `
+      <div class="max-w-2xl mx-auto mt-20 p-8 bg-white rounded-xl border border-rose-200">
+        <h2 class="text-xl font-bold text-rose-700 mb-3">No se pudo cargar data.json</h2>
+        <p class="text-slate-700 mb-3">Este reporte necesita el archivo <code class="bg-slate-100 px-1 rounded">data.json</code> en la misma carpeta. Si abriste el HTML con doble-click, los navegadores bloquean fetch local — necesitas servirlo con un servidor.</p>
+        <p class="text-slate-700 mb-2"><strong>Solución (Windows PowerShell):</strong></p>
+        <pre class="bg-slate-900 text-slate-100 text-sm rounded p-3 overflow-x-auto">cd "d:\\Programming\\Projects\\N8N JSON Automations"
+python -m http.server 8000</pre>
+        <p class="text-slate-700 mt-3">Luego abre <a href="http://localhost:8000/report.html" class="text-sky-600 underline">http://localhost:8000/report.html</a></p>
+        <p class="text-slate-500 text-xs mt-4">Detalle: ${e.message}</p>
+      </div>`;
+    throw e;
+  }
+}
+
+function dictToBarData(dict, top=null) {
+  let entries = Object.entries(dict);
+  if (top) entries = entries.slice(0, top);
+  return {
+    cats: entries.map(([k]) => k),
+    vals: entries.map(([,v]) => v),
+  };
+}
+
+function dictToPieData(dict, colorMap) {
+  return Object.entries(dict).map(([k,v]) => ({ name: k, value: v }));
+}
+
+// ---------- Executive summary ----------
+function renderSummary() {
+  const tot_posts = ['galletas','mabels','dia'].reduce((a,k)=>a+DATA.contexts[k].kpis.n_posts,0);
+  const tot_comments = ['galletas','mabels','dia'].reduce((a,k)=>a+DATA.contexts[k].kpis.n_comments,0);
+  const tot_reach = ['galletas','mabels','dia'].reduce((a,k)=>a+DATA.contexts[k].kpis.reach_total,0);
+  const tot_eng = ['galletas','mabels','dia'].reduce((a,k)=>a+DATA.contexts[k].kpis.engagement_total,0);
+  document.getElementById('kpi-total-posts').textContent = fmtInt(tot_posts);
+  document.getElementById('kpi-total-comments').textContent = fmtInt(tot_comments);
+  document.getElementById('kpi-total-reach').textContent = fmtInt(tot_reach);
+  document.getElementById('kpi-total-eng').textContent = fmtInt(tot_eng);
+
+  const m = DATA.contexts.mabels.kpis;
+  const d = DATA.contexts.dia.kpis;
+  const g = DATA.contexts.galletas.kpis;
+
+  const findings = [
+    `<strong>Mabel's lidera en alcance:</strong> ${fmtInt(m.reach_total)} de reach estimado vs ${fmtInt(d.reach_total)} de Día — ratio ~${(m.reach_total/d.reach_total).toFixed(1)}× a favor del líder.`,
+    `<strong>Día tiene mejor eficiencia relativa:</strong> ER medio ${fmtPct(d.er_avg,2)} vs Mabel's ${fmtPct(m.er_avg,2)}, y mayor % de posts virales (${fmtPct(d.pct_viral)} vs ${fmtPct(m.pct_viral)}).`,
+    `<strong>Sentiment sano en ambas marcas</strong>, pero Mabel's tiene ${fmtPct(m.pct_negative)} de negativo (vs ${fmtPct(d.pct_negative)} en Día) — concentrado en ${m.pct_negative > d.pct_negative ? 'precio y comparaciones' : 'logística'}.`,
+    `<strong>Día es la marca más comparada:</strong> ${fmtPct(d.pct_competitor)} de los comentarios mencionan competidores (vs ${fmtPct(m.pct_competitor)} en Mabel's).`,
+    `<strong>Ventana de community management lenta:</strong> tiempo de respuesta mediano ~${m.response_time_median.toFixed(0)}h en Mabel's y ~${d.response_time_median.toFixed(0)}h en Día — oportunidad clara de CX.`,
+    `<strong>Intención de compra alta:</strong> score medio ${m.purchase_intent_avg}/100 en Mabel's y ${d.purchase_intent_avg}/100 en Día — audiencia transaccional.`,
+    `<strong>${(m.pct_question*100).toFixed(0)}% de los comentarios de Mabel's son preguntas</strong> — oportunidad de FAQs y bots de respuesta.`,
+  ];
+  document.getElementById('key-findings').innerHTML = findings.map(f => `<li>${f}</li>`).join('');
+
+  // generated at
+  if (DATA.meta.generated_at) {
+    document.getElementById('generated-at').textContent = `Generado: ${new Date(DATA.meta.generated_at).toLocaleString('es-BO')} · Fuente: ${DATA.meta.source_file}`;
+  }
+}
+
+// ---------- Category section ----------
+function renderCategory() {
+  const c = DATA.contexts.galletas;
+  makeChart('chart-cat-platform', donutOption(dictToPieData(c.distributions.platform), {
+    instagram: '#e1306c', facebook: '#1877f2', tiktok: '#010101'
+  }));
+  makeChart('chart-cat-sentiment', donutOption(dictToPieData(c.distributions.sentiment_posts), SENT_COLOR));
+
+  const creator = dictToBarData(c.distributions.creator_type);
+  makeChart('chart-cat-creator', barOption(creator.cats, creator.vals, COLORS.galletas, { rotate: 25, showLabel: true }));
+
+  const topics = dictToBarData(c.distributions.topic_main_posts, 10);
+  makeChart('chart-cat-topics', barOption(topics.cats, topics.vals, COLORS.galletas, { horizontal: true, showLabel: true }));
+
+  const topPlatform = Object.entries(c.distributions.platform).sort((a,b)=>b[1]-a[1])[0];
+  const topTopic = Object.entries(c.distributions.topic_main_posts).sort((a,b)=>b[1]-a[1])[0];
+  const topCreator = Object.entries(c.distributions.creator_type).sort((a,b)=>b[1]-a[1])[0];
+
+  document.getElementById('cat-narrative').innerHTML = `
+    <h3 class="font-semibold text-slate-900 mb-3">Lectura</h3>
+    <ul>
+      <li>La conversación orgánica de "galletas" en Bolivia se concentra en <strong>${topPlatform[0]}</strong> (${topPlatform[1]} posts de ${c.kpis.n_posts}), seguido por las otras plataformas. La distribución sugiere dónde priorizar la presencia de marca.</li>
+      <li>El tema dominante es <strong>${topTopic[0]}</strong> (${topTopic[1]} posts), lo que indica el principal driver de conversación en la categoría — útil para alinear el calendario editorial.</li>
+      <li>El tipo de creador más activo es <strong>${topCreator[0]}</strong> (${topCreator[1]} posts) — relevante para decidir entre activación con marcas, foodies, micro-influencers o UGC.</li>
+      <li>El sentiment está dominado por <strong>NEUTRAL/POSITIVE</strong> con apenas ${fmtPct(c.kpis.pct_negative)} de NEGATIVE — la categoría es de baja toxicidad, lo que facilita activaciones audaces sin riesgo reputacional.</li>
+      <li><strong>${fmtPct(c.kpis.pct_viral)}</strong> de los posts son virales (ER &gt; 12%) — un benchmark realista para el sector galletero en Bolivia.</li>
+    </ul>
+  `;
+}
+
+// ---------- Benchmark section ----------
+function renderBenchmark() {
+  const m = DATA.contexts.mabels.kpis;
+  const d = DATA.contexts.dia.kpis;
+
+  const rows = [
+    { label: 'Posts analizados', m: m.n_posts, d: d.n_posts, fmt: 'int' },
+    { label: 'Engagement total', m: m.engagement_total, d: d.engagement_total, fmt: 'int' },
+    { label: 'Reach estimado', m: m.reach_total, d: d.reach_total, fmt: 'int' },
+    { label: 'Likes promedio', m: m.likes_avg, d: d.likes_avg, fmt: 'int' },
+    { label: 'Engagement Rate medio', m: m.er_avg, d: d.er_avg, fmt: 'pct' },
+    { label: 'ER mediano', m: m.er_median, d: d.er_median, fmt: 'pct' },
+    { label: '% Posts virales (ER>12%)', m: m.pct_viral, d: d.pct_viral, fmt: 'pct' },
+    { label: '% Sentiment positivo', m: m.pct_positive, d: d.pct_positive, fmt: 'pct' },
+    { label: '% Sentiment negativo', m: m.pct_negative, d: d.pct_negative, fmt: 'pct' },
+    { label: '% Comentarios pregunta', m: m.pct_question, d: d.pct_question, fmt: 'pct' },
+    { label: '% Comentarios queja', m: m.pct_complaint, d: d.pct_complaint, fmt: 'pct' },
+    { label: '% Menciones a competidores', m: m.pct_competitor, d: d.pct_competitor, fmt: 'pct' },
+    { label: 'Purchase intent medio (0-100)', m: m.purchase_intent_avg, d: d.purchase_intent_avg, fmt: 'float' },
+    { label: 'Tiempo de respuesta mediano (h)', m: m.response_time_median, d: d.response_time_median, fmt: 'float' },
+  ];
+
+  const fmt = (v, t) => t==='pct' ? fmtPct(v,2) : t==='float' ? fmtFloat(v) : fmtInt(v);
+  document.getElementById('benchmark-table').innerHTML = rows.map(r => {
+    const diff = r.m - r.d;
+    const sign = diff > 0 ? '+' : '';
+    let diffStr;
+    if (r.fmt === 'pct') diffStr = sign + (diff*100).toFixed(2) + ' pp';
+    else if (r.fmt === 'float') diffStr = sign + diff.toFixed(2);
+    else diffStr = sign + fmtInt(diff);
+    const cls = diff > 0 ? 'text-sky-600' : diff < 0 ? 'text-rose-600' : 'text-slate-500';
+    return `<tr>
+      <td class="px-4 py-2 text-slate-700">${r.label}</td>
+      <td class="px-4 py-2 text-right kpi-num font-semibold text-sky-600">${fmt(r.m, r.fmt)}</td>
+      <td class="px-4 py-2 text-right kpi-num font-semibold text-rose-600">${fmt(r.d, r.fmt)}</td>
+      <td class="px-4 py-2 text-right kpi-num text-xs ${cls}">${diffStr}</td>
+    </tr>`;
+  }).join('');
+
+  // Engagement bar
+  makeChart('chart-bench-eng', {
+    tooltip: { trigger: 'axis' },
+    legend: { bottom: 0, textStyle: { fontSize: 11 } },
+    grid: { left:'3%', right:'4%', bottom:'15%', top:'8%', containLabel:true },
+    xAxis: { type: 'category', data: ['Engagement total', 'Reach estimado'] },
+    yAxis: { type: 'value', axisLabel: { formatter: v => v >= 1e6 ? (v/1e6).toFixed(1)+'M' : v >= 1e3 ? (v/1e3).toFixed(0)+'K' : v } },
+    series: [
+      { name: "Mabel's", type: 'bar', data: [m.engagement_total, m.reach_total], itemStyle: { color: COLORS.mabels, borderRadius: [4,4,0,0] } },
+      { name: 'Día', type: 'bar', data: [d.engagement_total, d.reach_total], itemStyle: { color: COLORS.dia, borderRadius: [4,4,0,0] } },
+    ]
+  });
+
+  // ER by tier
+  const tiers = ['nano','micro','macro','mega'];
+  const mTier = DATA.contexts.mabels.er_by_tier;
+  const dTier = DATA.contexts.dia.er_by_tier;
+  makeChart('chart-bench-er-tier', {
+    tooltip: { trigger: 'axis', valueFormatter: v => v == null ? '—' : (v*100).toFixed(2)+'%' },
+    legend: { bottom: 0, textStyle: { fontSize: 11 } },
+    grid: { left:'3%', right:'4%', bottom:'15%', top:'8%', containLabel:true },
+    xAxis: { type: 'category', data: tiers },
+    yAxis: { type: 'value', axisLabel: { formatter: v => (v*100).toFixed(0)+'%' } },
+    series: [
+      { name: "Mabel's", type: 'bar', data: tiers.map(t => mTier[t] || null), itemStyle: { color: COLORS.mabels, borderRadius: [4,4,0,0] } },
+      { name: 'Día', type: 'bar', data: tiers.map(t => dTier[t] || null), itemStyle: { color: COLORS.dia, borderRadius: [4,4,0,0] } },
+    ]
+  });
+
+  // Sentiment stacked
+  const sentCats = ['POSITIVE','NEUTRAL','NEGATIVE'];
+  const mSent = DATA.contexts.mabels.distributions.sentiment_posts;
+  const dSent = DATA.contexts.dia.distributions.sentiment_posts;
+  makeChart('chart-bench-sentiment', {
+    tooltip: { trigger: 'axis' },
+    legend: { bottom: 0, textStyle: { fontSize: 11 } },
+    grid: { left:'3%', right:'4%', bottom:'15%', top:'8%', containLabel:true },
+    xAxis: { type: 'category', data: ["Mabel's", 'Día'] },
+    yAxis: { type: 'value' },
+    series: sentCats.map(s => ({
+      name: s,
+      type: 'bar',
+      stack: 'sent',
+      data: [mSent[s] || 0, dSent[s] || 0],
+      itemStyle: { color: SENT_COLOR[s] },
+    }))
+  });
+
+  // Tier distribution
+  const mTierDist = DATA.contexts.mabels.distributions.tier;
+  const dTierDist = DATA.contexts.dia.distributions.tier;
+  makeChart('chart-bench-tier', {
+    tooltip: { trigger: 'axis' },
+    legend: { bottom: 0, textStyle: { fontSize: 11 } },
+    grid: { left:'3%', right:'4%', bottom:'15%', top:'8%', containLabel:true },
+    xAxis: { type: 'category', data: tiers },
+    yAxis: { type: 'value' },
+    series: [
+      { name: "Mabel's", type: 'bar', data: tiers.map(t => mTierDist[t] || 0), itemStyle: { color: COLORS.mabels, borderRadius: [4,4,0,0] } },
+      { name: 'Día', type: 'bar', data: tiers.map(t => dTierDist[t] || 0), itemStyle: { color: COLORS.dia, borderRadius: [4,4,0,0] } },
+    ]
+  });
+
+  // Narrative
+  const mLeader = m.engagement_total > d.engagement_total ? "Mabel's" : 'Día';
+  const erLeader = m.er_avg > d.er_avg ? "Mabel's" : 'Día';
+  const reachRatio = (m.reach_total / d.reach_total).toFixed(1);
+  document.getElementById('bench-narrative').innerHTML = `
+    <h3 class="font-semibold text-slate-900 mb-3">Lectura del benchmark</h3>
+    <ul>
+      <li><strong>Lente 2 (alcance absoluto):</strong> ${mLeader} domina con ~${reachRatio}× más reach estimado. Esto es esperable porque Mabel's concentra ${DATA.contexts.mabels.distributions.tier.mega || 0} cuentas mega vs ${DATA.contexts.dia.distributions.tier.mega || 0} en Día.</li>
+      <li><strong>Lente 1 (eficiencia):</strong> ${erLeader} tiene mejor ER medio (${fmtPct(Math.max(m.er_avg, d.er_avg),2)}). Sin embargo, este número es engañoso porque Día tiene más cuentas micro/macro y Mabel's tiene más mega — los tiers no son comparables 1:1.</li>
+      <li><strong>Lente 3 (eficiencia ajustada):</strong> mirando ER por tier en el gráfico, ${dTier.micro > mTier.micro ? 'Día gana en el segmento micro' : "Mabel's gana en el segmento micro"} (${fmtPct(Math.max(mTier.micro||0, dTier.micro||0),2)} mediano). Esta es la métrica relevante para decisiones de asignación de presupuesto.</li>
+      <li><strong>Sentiment:</strong> Mabel's tiene mayor proporción positiva (${fmtPct(m.pct_positive)}) pero también mayor negativa (${fmtPct(m.pct_negative)}) — la marca polariza más. Día tiene una conversación más equilibrada.</li>
+      <li><strong>Share of conversation:</strong> Día es mencionada por ${fmtPct(d.pct_competitor)} de los comentarios junto a competidores (vs ${fmtPct(m.pct_competitor)} de Mabel's) — la marca challenger es la que se compara más, lo cual es típico del rol de retador.</li>
+      <li><strong>Distribución de canal:</strong> Mabel's es Instagram-first (${DATA.contexts.mabels.distributions.platform.instagram || 0} posts) mientras Día tiene mayor peso en Facebook (${DATA.contexts.dia.distributions.platform.facebook || 0} posts) — diferencia estratégica relevante para planning.</li>
+    </ul>
+  `;
+}
+
+// ---------- VoC ----------
+function renderVoC() {
+  ['mabels','dia','galletas'].forEach(k => {
+    const data = dictToBarData(DATA.contexts[k].distributions.topic_main_comments, 8);
+    makeChart(`chart-voc-topics-${k}`, barOption(data.cats, data.vals, CTX_COLOR[k], { horizontal: true, showLabel: true }));
+  });
+
+  // Sentiment grouped
+  const sents = ['POSITIVE','NEUTRAL','NEGATIVE'];
+  const ctxs = ['mabels','dia','galletas'];
+  makeChart('chart-voc-sentiment', {
+    tooltip: { trigger: 'axis' },
+    legend: { bottom: 0, textStyle: { fontSize: 11 } },
+    grid: { left:'3%', right:'4%', bottom:'15%', top:'8%', containLabel:true },
+    xAxis: { type: 'category', data: sents },
+    yAxis: { type: 'value' },
+    series: ctxs.map(k => ({
+      name: CTX_LABEL[k],
+      type: 'bar',
+      data: sents.map(s => DATA.contexts[k].distributions.sentiment_comments[s] || 0),
+      itemStyle: { color: CTX_COLOR[k], borderRadius: [4,4,0,0] },
+    }))
+  });
+
+  // Flags grouped
+  const flagLabels = ['% Pregunta','% Queja','% Menciona competidor'];
+  makeChart('chart-voc-flags', {
+    tooltip: { trigger: 'axis', valueFormatter: v => (v*100).toFixed(1)+'%' },
+    legend: { bottom: 0, textStyle: { fontSize: 11 } },
+    grid: { left:'3%', right:'4%', bottom:'15%', top:'8%', containLabel:true },
+    xAxis: { type: 'category', data: flagLabels },
+    yAxis: { type: 'value', axisLabel: { formatter: v => (v*100).toFixed(0)+'%' } },
+    series: ctxs.map(k => ({
+      name: CTX_LABEL[k],
+      type: 'bar',
+      data: [DATA.contexts[k].kpis.pct_question, DATA.contexts[k].kpis.pct_complaint, DATA.contexts[k].kpis.pct_competitor],
+      itemStyle: { color: CTX_COLOR[k], borderRadius: [4,4,0,0] },
+    }))
+  });
+
+  // Intent lists
+  const renderIntent = (containerId, ctx) => {
+    const items = DATA.contexts[ctx].high_intent.slice(0, 5);
+    document.getElementById(containerId).innerHTML = items.map(c => `
+      <div class="border-l-2 border-emerald-400 pl-3 py-1">
+        <div class="flex justify-between text-xs text-slate-500 mb-1">
+          <span><strong>@${c.username}</strong> · ${c.source}</span>
+          <span class="pill bg-emerald-100 text-emerald-800">PI ${c.purchase_intent}</span>
+        </div>
+        <p class="text-sm text-slate-700">${escapeHtml(c.text)}</p>
+        <div class="text-xs text-slate-400 mt-1">tema: ${c.topic} · ${c.likes} likes</div>
+      </div>
+    `).join('');
+  };
+  renderIntent('list-intent-mabels', 'mabels');
+  renderIntent('list-intent-dia', 'dia');
+
+  // Narrative
+  const m = DATA.contexts.mabels;
+  const d = DATA.contexts.dia;
+  const topMabel = Object.entries(m.distributions.topic_main_comments).sort((a,b)=>b[1]-a[1])[0];
+  const topDia = Object.entries(d.distributions.topic_main_comments).sort((a,b)=>b[1]-a[1])[0];
+  document.getElementById('voc-narrative').innerHTML = `
+    <h3 class="font-semibold text-slate-900 mb-3">Lectura de la voz del cliente</h3>
+    <ul>
+      <li>El tema dominante de Mabel's en comentarios es <strong>${topMabel[0]}</strong> (${topMabel[1]} comentarios) — refleja el vínculo emocional con la marca líder.</li>
+      <li>En Día el tema dominante es <strong>${topDia[0]}</strong> (${topDia[1]} comentarios) — pero Día tiene mayor peso de <strong>logística</strong> (${d.distributions.topic_main_comments.logistica || 0} comentarios) que Mabel's (${m.distributions.topic_main_comments.logistica || 0}). Esto indica fricción de distribución/disponibilidad.</li>
+      <li><strong>Intención de compra:</strong> ambas marcas muestran scores promedio similares (Mabel's ${m.kpis.purchase_intent_avg}, Día ${d.kpis.purchase_intent_avg} sobre 100). Los comentarios destacados en las cajas siguientes son los de mayor PI — útiles para retargeting o respuesta directa.</li>
+      <li><strong>Quejas explícitas:</strong> ${fmtPct(m.kpis.pct_complaint)} en Mabel's vs ${fmtPct(d.kpis.pct_complaint)} en Día — Día tiene una proporción ligeramente mayor de quejas, consistente con los temas de logística.</li>
+      <li><strong>Menciones cruzadas a competidores:</strong> Día tiene ${fmtPct(d.kpis.pct_competitor)} (vs ${fmtPct(m.kpis.pct_competitor)} en Mabel's). Como challenger, Día es la marca más comparada — riesgo de canibalización de mensaje pero también oportunidad de captar conversiones de fans de Mabel's.</li>
+    </ul>
+  `;
+}
+
+// ---------- Content performance ----------
+function renderContent(ctx) {
+  const c = DATA.contexts[ctx];
+
+  const renderEngBar = (id, items, colorBy) => {
+    const cats = items.map(x => x.key);
+    const vals = items.map(x => x.eng_mean);
+    makeChart(id, {
+      tooltip: { trigger: 'axis', formatter: p => {
+        const it = items[p[0].dataIndex];
+        return `<b>${it.key}</b><br>n=${it.n} · eng medio: ${fmtInt(it.eng_mean)} · ER: ${fmtPct(it.er_mean,2)}`;
+      }},
+      grid: { left:'3%', right:'4%', bottom:'8%', top:'6%', containLabel:true },
+      xAxis: { type: 'value', axisLabel: { fontSize: 10, formatter: v => v >= 1e3 ? (v/1e3).toFixed(0)+'K' : v } },
+      yAxis: { type: 'category', data: cats, inverse: true, axisLabel: { fontSize: 10 } },
+      series: [{
+        type: 'bar',
+        data: vals,
+        itemStyle: { color: CTX_COLOR[ctx], borderRadius: [0,4,4,0] },
+        label: { show: true, position: 'right', fontSize: 10, formatter: p => fmtInt(items[p.dataIndex].eng_mean) },
+      }],
+    });
+  };
+
+  renderEngBar('chart-content-scene', c.eng_by_scene);
+  renderEngBar('chart-content-emotion', c.eng_by_emotion);
+  renderEngBar('chart-content-creator', c.eng_by_creator_type);
+
+  // Paid vs organic
+  const pvo = c.paid_vs_organic;
+  makeChart('chart-content-paid', {
+    tooltip: { trigger: 'axis', valueFormatter: v => fmtInt(Math.round(v)) },
+    legend: { bottom: 0, textStyle: { fontSize: 11 } },
+    grid: { left:'3%', right:'4%', bottom:'15%', top:'8%', containLabel:true },
+    xAxis: { type: 'category', data: ['Engagement medio'] },
+    yAxis: { type: 'value', axisLabel: { formatter: v => v >= 1e3 ? (v/1e3).toFixed(0)+'K' : v } },
+    series: [
+      { name: `Paid (n=${pvo.paid?.n||0})`, type: 'bar', data: [pvo.paid?.eng_mean||0], itemStyle: { color: '#a855f7', borderRadius: [4,4,0,0] } },
+      { name: `Orgánico (n=${pvo.organic?.n||0})`, type: 'bar', data: [pvo.organic?.eng_mean||0], itemStyle: { color: '#22c55e', borderRadius: [4,4,0,0] } },
+    ]
+  });
+
+  // Hour
+  const hours = Array.from({length:24}, (_,i) => i);
+  const hourMap = Object.fromEntries(c.hourly.map(h => [h.hour, h.eng_mean]));
+  makeChart('chart-content-hour', {
+    tooltip: { trigger: 'axis' },
+    grid: { left:'3%', right:'4%', bottom:'8%', top:'6%', containLabel:true },
+    xAxis: { type: 'category', data: hours, axisLabel: { fontSize: 10 } },
+    yAxis: { type: 'value', axisLabel: { formatter: v => v >= 1e3 ? (v/1e3).toFixed(0)+'K' : v } },
+    series: [{
+      type: 'line', smooth: true,
+      data: hours.map(h => hourMap[h] || 0),
+      itemStyle: { color: CTX_COLOR[ctx] },
+      areaStyle: { color: CTX_COLOR[ctx], opacity: 0.15 },
+    }]
+  });
+
+  // Day of week
+  const dowOrder = ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+  const dowMap = Object.fromEntries(c.dow.map(x => [x.dow, x.eng_mean]));
+  makeChart('chart-content-dow', barOption(dowOrder.map(d => d.slice(0,3)), dowOrder.map(d => dowMap[d] || 0), CTX_COLOR[ctx], { showLabel: false }));
+
+  // Top posts table
+  const tbody = document.getElementById('top-posts-table');
+  tbody.innerHTML = c.top_posts.slice(0, 10).map((p, i) => `
+    <tr class="hover:bg-slate-50">
+      <td class="px-3 py-2 text-slate-400">${i+1}</td>
+      <td class="px-3 py-2"><a href="${p.post_url}" target="_blank" class="text-sky-600 hover:underline">@${p.username}</a></td>
+      <td class="px-3 py-2 text-slate-600">${p.source}</td>
+      <td class="px-3 py-2 text-slate-600">${p.media_type}</td>
+      <td class="px-3 py-2 text-right kpi-num">${fmtInt(p.likes)}</td>
+      <td class="px-3 py-2 text-right kpi-num font-semibold">${fmtInt(p.engagement)}</td>
+      <td class="px-3 py-2 text-right kpi-num">${fmtPct(p.er,2)}</td>
+      <td class="px-3 py-2"><span class="pill bg-slate-100 text-slate-700">${p.topic}</span></td>
+      <td class="px-3 py-2 text-slate-500 text-xs">${p.scene}</td>
+    </tr>
+  `).join('');
+
+  // Narrative
+  const topScene = c.eng_by_scene[0];
+  const topEmotion = c.eng_by_emotion[0];
+  const topCreator = c.eng_by_creator_type[0];
+  const paidWins = (pvo.paid?.eng_mean || 0) > (pvo.organic?.eng_mean || 0);
+  document.getElementById('content-narrative').innerHTML = `
+    <h3 class="font-semibold text-slate-900 mb-3">Lectura de performance — ${CTX_LABEL[ctx]}</h3>
+    <ul>
+      <li>El formato de escena con mayor engagement medio es <strong>${topScene.key}</strong> (${fmtInt(topScene.eng_mean)} eng/post sobre ${topScene.n} posts) — priorizar este tipo de contenido en el calendario.</li>
+      <li>La emoción dominante con mejor performance es <strong>${topEmotion.key}</strong> (${fmtInt(topEmotion.eng_mean)} eng/post). Esto sugiere el tono editorial óptimo.</li>
+      <li>El tipo de creador más eficiente es <strong>${topCreator.key}</strong> (${fmtInt(topCreator.eng_mean)} eng/post promedio).</li>
+      <li><strong>Paid vs orgánico:</strong> los posts ${paidWins ? 'pagados' : 'orgánicos'} generan en promedio más engagement (${fmtInt(paidWins ? pvo.paid.eng_mean : pvo.organic.eng_mean)} vs ${fmtInt(paidWins ? pvo.organic.eng_mean : pvo.paid.eng_mean)}). ${paidWins ? 'El boost pagado vale la pena pero hay que validar el CPM con datos reales.' : 'El contenido orgánico está superando al pagado — revisar mensaje y targeting de las campañas.'}</li>
+      <li>El día y hora con mejor performance promedio te lo muestran los gráficos de patrón temporal — clave para programar el calendario editorial.</li>
+    </ul>
+  `;
+}
+
+// ---------- Creators ----------
+function renderCreators(ctx) {
+  const c = DATA.contexts[ctx];
+  const tbody = document.getElementById('creators-table');
+  tbody.innerHTML = c.top_creators.map((cr, i) => {
+    const tierColor = { nano:'bg-slate-100 text-slate-700', micro:'bg-sky-100 text-sky-700', macro:'bg-violet-100 text-violet-700', mega:'bg-amber-100 text-amber-700' }[cr.tier] || 'bg-slate-100 text-slate-700';
+    return `
+      <tr class="hover:bg-slate-50">
+        <td class="px-3 py-2 text-slate-400">${i+1}</td>
+        <td class="px-3 py-2 font-medium">@${cr.username}</td>
+        <td class="px-3 py-2"><span class="pill ${tierColor}">${cr.tier}</span></td>
+        <td class="px-3 py-2 text-slate-600">${cr.creator_type}</td>
+        <td class="px-3 py-2 text-right kpi-num">${fmtInt(cr.followers)}</td>
+        <td class="px-3 py-2 text-right kpi-num">${cr.posts}</td>
+        <td class="px-3 py-2 text-right kpi-num">${fmtInt(cr.eng_total)}</td>
+        <td class="px-3 py-2 text-right kpi-num">${fmtPct(cr.er_mean,2)}</td>
+        <td class="px-3 py-2 text-right kpi-num ${cr.zscore_mean > 0 ? 'text-emerald-600' : 'text-rose-600'}">${cr.zscore_mean > 0 ? '+' : ''}${cr.zscore_mean.toFixed(2)}</td>
+        <td class="px-3 py-2 text-right kpi-num font-semibold">${cr.eff_mean.toFixed(2)}</td>
+      </tr>
+    `;
+  }).join('');
+}
+
+// ---------- CX ----------
+function renderCX() {
+  // Response time histogram (Mabel's vs Día)
+  const buckets = DATA.contexts.mabels.response_time_buckets.map(b => b.bucket);
+  makeChart('chart-cx-response', {
+    tooltip: { trigger: 'axis' },
+    legend: { bottom: 0, textStyle: { fontSize: 11 } },
+    grid: { left:'3%', right:'4%', bottom:'15%', top:'8%', containLabel:true },
+    xAxis: { type: 'category', data: buckets },
+    yAxis: { type: 'value' },
+    series: [
+      { name: "Mabel's", type: 'bar', data: DATA.contexts.mabels.response_time_buckets.map(b => b.n), itemStyle: { color: COLORS.mabels, borderRadius: [4,4,0,0] } },
+      { name: 'Día', type: 'bar', data: DATA.contexts.dia.response_time_buckets.map(b => b.n), itemStyle: { color: COLORS.dia, borderRadius: [4,4,0,0] } },
+    ]
+  });
+
+  // Complaint topics (combined Mabel's + Día)
+  const merge = (a, b) => {
+    const out = {...a};
+    for (const [k,v] of Object.entries(b)) out[k] = (out[k]||0) + v;
+    return out;
+  };
+  const ctMerged = merge(DATA.contexts.mabels.complaint_topics, DATA.contexts.dia.complaint_topics);
+  const ctData = dictToBarData(Object.fromEntries(Object.entries(ctMerged).sort((a,b)=>b[1]-a[1])));
+  makeChart('chart-cx-complaint-topics', barOption(ctData.cats, ctData.vals, '#ef4444', { horizontal: true, showLabel: true }));
+
+  // Complaint lists
+  const renderComplaints = (containerId, ctx) => {
+    const items = DATA.contexts[ctx].complaints.slice(0, 6);
+    document.getElementById(containerId).innerHTML = items.map(c => `
+      <div class="border-l-2 border-rose-400 pl-3 py-1">
+        <div class="flex justify-between text-xs text-slate-500 mb-1">
+          <span><strong>@${c.username}</strong> · ${c.source}</span>
+          <span class="flex gap-1">
+            ${c.mentions_competitor ? '<span class="pill bg-violet-100 text-violet-800">cita competidor</span>' : ''}
+            <span class="pill bg-rose-100 text-rose-800">${c.likes} likes</span>
+          </span>
+        </div>
+        <p class="text-sm text-slate-700">${escapeHtml(c.text)}</p>
+        <div class="text-xs text-slate-400 mt-1">tema: ${c.topic} · sentiment: ${c.sentiment}</div>
+      </div>
+    `).join('');
+  };
+  renderComplaints('list-complaints-mabels', 'mabels');
+  renderComplaints('list-complaints-dia', 'dia');
+
+  const m = DATA.contexts.mabels.kpis;
+  const d = DATA.contexts.dia.kpis;
+  document.getElementById('cx-narrative').innerHTML = `
+    <h3 class="font-semibold text-slate-900 mb-3">Lectura CX</h3>
+    <ul>
+      <li><strong>Ventana de respuesta de la audiencia:</strong> el tiempo mediano entre el post y los comentarios es de ~${m.response_time_median.toFixed(0)}h en Mabel's y ~${d.response_time_median.toFixed(0)}h en Día. La curva muestra que la mayor parte del engagement ocurre en las primeras 24-48h — clave para definir SLA de community management.</li>
+      <li><strong>Temas de queja recurrentes:</strong> el gráfico de la derecha muestra los temas más frecuentes en comentarios marcados como queja explícita. Logística aparece como el principal driver de fricción (especialmente en Día con ${DATA.contexts.dia.distributions.topic_main_comments.logistica || 0} comentarios sobre el tema).</li>
+      <li><strong>Quejas con alta visibilidad:</strong> las cajas siguientes muestran las quejas con más likes — son las que más amplifican negativamente y deben tener respuesta prioritaria. Las que mencionan competidores son aún más urgentes (riesgo de migración).</li>
+      <li><strong>Recomendación operativa:</strong> establecer SLA de respuesta &lt; 6h para quejas y &lt; 24h para preguntas, con triage automático por <code class="bg-slate-100 px-1 rounded text-xs">complaint_flag</code> y <code class="bg-slate-100 px-1 rounded text-xs">has_question</code>.</li>
+    </ul>
+  `;
+}
+
+// ---------- Conclusions ----------
+function renderConclusions() {
+  const m = DATA.contexts.mabels.kpis;
+  const d = DATA.contexts.dia.kpis;
+
+  const positives = [
+    `Sentiment positivo robusto en ambas marcas (Mabel's ${fmtPct(m.pct_positive)}, Día ${fmtPct(d.pct_positive)}).`,
+    `Intención de compra alta en comentarios — score medio ${m.purchase_intent_avg}/100 en Mabel's y ${d.purchase_intent_avg}/100 en Día.`,
+    `${fmtPct(m.pct_viral)} de los posts de Mabel's son virales (ER>12%) — la marca tiene capacidad de generar momentos de alta resonancia.`,
+    `Día logra mejor ER medio (${fmtPct(d.er_avg,2)}) que Mabel's (${fmtPct(m.er_avg,2)}) — su contenido conecta más por unidad de seguidor.`,
+    `Conversación de baja toxicidad: solo ${fmtPct(d.pct_negative)}-${fmtPct(m.pct_negative)} de sentiment negativo.`,
+  ];
+  const negatives = [
+    `Tiempo de respuesta de la audiencia mediano de ~${Math.max(m.response_time_median, d.response_time_median).toFixed(0)}h sugiere que falta acción de community management en la ventana caliente (&lt;24h).`,
+    `Día concentra ${fmtPct(d.pct_competitor)} de menciones cruzadas a competidores — riesgo y oportunidad simultáneos.`,
+    `${fmtPct(m.pct_question)} de comentarios en Mabel's son preguntas que probablemente no se están respondiendo a tiempo.`,
+    `Logística aparece como tema recurrente de queja — posible fricción operativa que escala a redes.`,
+    `Mabel's tiene ${fmtPct(m.pct_negative)} de sentiment negativo (mayor que Día) — la polarización es propia del líder pero hay que monitorearla.`,
+  ];
+  document.getElementById('conclusions-positive').innerHTML = positives.map(x => `<li>${x}</li>`).join('');
+  document.getElementById('conclusions-negative').innerHTML = negatives.map(x => `<li>${x}</li>`).join('');
+
+  const recs = [
+    `<strong>Establecer SLA de community management de &lt;6h para quejas y &lt;24h para preguntas.</strong> Triage automático usando los flags <code class="bg-slate-100 px-1 rounded text-xs">complaint_flag</code>, <code class="bg-slate-100 px-1 rounded text-xs">has_question</code> y <code class="bg-slate-100 px-1 rounded text-xs">purchase_intent_score</code>. Encaja con un workflow N8N que envíe alertas a Slack/email.`,
+    `<strong>Replicar el formato/escena ganador de cada marca</strong> (ver sección 6) en los próximos 30 días — A/B-testear vs el calendario actual.`,
+    `<strong>Activación con creators del top 10 por efficiency_score</strong> (sección 7), priorizando los del segmento micro/macro con z-score positivo. Mejor ROI esperado que ir a mega.`,
+    `<strong>Plan de respuesta a quejas de logística:</strong> diseñar respuestas estandarizadas y un canal directo (DM o WhatsApp) para escalar casos a operaciones.`,
+    `<strong>Monitoreo continuo de menciones cruzadas a competidores:</strong> automatizar alerta cuando un comentario con <code class="bg-slate-100 px-1 rounded text-xs">mentions_competitor=true</code> tiene &gt;50 likes — momento crítico de respuesta de marca.`,
+    `<strong>Migrar el reporte a un workflow N8N</strong>: trigger semanal → leer Excel actualizado → correr extractor.py → desplegar HTML actualizado → notificar al stakeholder. Esto cierra el loop de análisis recurrente.`,
+  ];
+  document.getElementById('recommendations').innerHTML = recs.map(x => `<li>${x}</li>`).join('');
+}
+
+// ---------- Utility ----------
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+// ============================================================
+// INIT
+// ============================================================
+async function init() {
+  await loadData();
+  renderSummary();
+  renderCategory();
+  renderBenchmark();
+  renderVoC();
+  renderContent('mabels');
+  renderCreators('mabels');
+  renderCX();
+  renderConclusions();
+
+  document.getElementById('content-context').addEventListener('change', e => renderContent(e.target.value));
+  document.getElementById('creators-context').addEventListener('change', e => renderCreators(e.target.value));
+}
+
+init();
+</script>
+
+</body>
+</html>

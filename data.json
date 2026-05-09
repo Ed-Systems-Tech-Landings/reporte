@@ -1,0 +1,3100 @@
+{
+  "meta": {
+    "source_file": "social_listening_galletas_bolivia.xlsx",
+    "generated_at": "2026-05-09T14:25:43.085699",
+    "note": "Datos ficticios — generados para validar pipeline de social listening."
+  },
+  "contexts": {
+    "galletas": {
+      "label": "Búsqueda 'Galletas'",
+      "kpis": {
+        "n_posts": 200,
+        "n_comments": 200,
+        "engagement_total": 989918,
+        "likes_avg": 4126.3,
+        "er_avg": 0.0739,
+        "er_median": 0.0606,
+        "reach_total": 14982883,
+        "pct_positive": 0.41,
+        "pct_negative": 0.08,
+        "pct_neutral": 0.51,
+        "pct_viral": 0.125,
+        "pct_question": 0.305,
+        "pct_complaint": 0.105,
+        "pct_competitor": 0.11,
+        "purchase_intent_avg": 63.3,
+        "response_time_median": 85.0
+      },
+      "distributions": {
+        "platform": {
+          "instagram": 82,
+          "facebook": 72,
+          "tiktok": 46
+        },
+        "media_type": {
+          "video": 99,
+          "image": 45,
+          "carousel": 41,
+          "reel": 15
+        },
+        "tier": {
+          "micro": 123,
+          "macro": 36,
+          "mega": 28,
+          "nano": 13
+        },
+        "creator_type": {
+          "brand": 61,
+          "foodie": 37,
+          "micro_influencer": 34,
+          "ugc": 30,
+          "macro_influencer": 26,
+          "kids_account": 12
+        },
+        "scene_type": {
+          "static_image": 86,
+          "ugc_review": 16,
+          "lifestyle": 16,
+          "unboxing": 15,
+          "comedy": 14,
+          "recipe": 11,
+          "behind_the_scenes": 11,
+          "jingle_ad": 11,
+          "tutorial": 8,
+          "comparison_test": 8,
+          "kids_recreo": 4
+        },
+        "emotion": {
+          "nostalgia": 42,
+          "surprise": 31,
+          "frustration": 30,
+          "joy": 28,
+          "hunger": 25,
+          "neutral": 22,
+          "excitement": 22
+        },
+        "topic_main_posts": {
+          "ocasion_consumo": 36,
+          "consulta": 30,
+          "afecto": 23,
+          "precio": 17,
+          "logistica": 17,
+          "novedad": 15,
+          "salud": 14,
+          "promocion": 12,
+          "queja": 11,
+          "comparacion": 10
+        },
+        "topic_main_comments": {
+          "consulta": 48,
+          "afecto": 44,
+          "calidad": 29,
+          "producto": 24,
+          "ocasion_consumo": 19,
+          "logistica": 15,
+          "comparacion": 8,
+          "precio": 8,
+          "queja": 5
+        },
+        "sentiment_posts": {
+          "NEUTRAL": 102,
+          "POSITIVE": 82,
+          "NEGATIVE": 16
+        },
+        "sentiment_comments": {
+          "POSITIVE": 97,
+          "NEUTRAL": 82,
+          "NEGATIVE": 21
+        },
+        "paid_partnership": {
+          "False": 113,
+          "True": 87
+        },
+        "audio_type": {
+          "no_audio": 86,
+          "jingle": 25,
+          "voiceover": 21,
+          "trending_audio": 20,
+          "music_only": 16,
+          "original_sound": 16,
+          "dialogue": 16
+        },
+        "cta": {
+          "compra_ya": 33,
+          "visita_supermercado": 32,
+          "prueba_y_comenta": 31,
+          "registrate_promo": 30,
+          "comparte": 28,
+          "ninguno": 28,
+          "etiqueta_amigo": 18
+        },
+        "language": {
+          "es": 196,
+          "mixed": 4
+        },
+        "gender": {
+          "FEMALE": 121,
+          "MALE": 69
+        },
+        "day_of_week": {
+          "Sunday": 36,
+          "Wednesday": 32,
+          "Thursday": 31,
+          "Friday": 31,
+          "Tuesday": 29,
+          "Monday": 25,
+          "Saturday": 16
+        }
+      },
+      "er_by_tier": {
+        "macro": 0.0475,
+        "mega": 0.0549,
+        "micro": 0.0643,
+        "nano": 0.0922
+      },
+      "eng_by_scene": [
+        {
+          "key": "kids_recreo",
+          "n": 4,
+          "eng_total": 52870,
+          "eng_mean": 13217.5,
+          "er_mean": 0.078
+        },
+        {
+          "key": "recipe",
+          "n": 11,
+          "eng_total": 87687,
+          "eng_mean": 7971.5,
+          "er_mean": 0.0888
+        },
+        {
+          "key": "ugc_review",
+          "n": 16,
+          "eng_total": 114159,
+          "eng_mean": 7134.9,
+          "er_mean": 0.0798
+        },
+        {
+          "key": "jingle_ad",
+          "n": 11,
+          "eng_total": 65750,
+          "eng_mean": 5977.3,
+          "er_mean": 0.0918
+        },
+        {
+          "key": "behind_the_scenes",
+          "n": 11,
+          "eng_total": 64178,
+          "eng_mean": 5834.4,
+          "er_mean": 0.0738
+        },
+        {
+          "key": "unboxing",
+          "n": 15,
+          "eng_total": 87056,
+          "eng_mean": 5803.7,
+          "er_mean": 0.1328
+        },
+        {
+          "key": "static_image",
+          "n": 86,
+          "eng_total": 367314,
+          "eng_mean": 4271.1,
+          "er_mean": 0.0512
+        },
+        {
+          "key": "comedy",
+          "n": 14,
+          "eng_total": 55204,
+          "eng_mean": 3943.1,
+          "er_mean": 0.0939
+        },
+        {
+          "key": "comparison_test",
+          "n": 8,
+          "eng_total": 31027,
+          "eng_mean": 3878.4,
+          "er_mean": 0.0847
+        },
+        {
+          "key": "lifestyle",
+          "n": 16,
+          "eng_total": 52175,
+          "eng_mean": 3260.9,
+          "er_mean": 0.0839
+        },
+        {
+          "key": "tutorial",
+          "n": 8,
+          "eng_total": 12498,
+          "eng_mean": 1562.2,
+          "er_mean": 0.0822
+        }
+      ],
+      "eng_by_emotion": [
+        {
+          "key": "frustration",
+          "n": 30,
+          "eng_total": 257964,
+          "eng_mean": 8598.8,
+          "er_mean": 0.0737
+        },
+        {
+          "key": "neutral",
+          "n": 22,
+          "eng_total": 138956,
+          "eng_mean": 6316.2,
+          "er_mean": 0.0664
+        },
+        {
+          "key": "joy",
+          "n": 28,
+          "eng_total": 147906,
+          "eng_mean": 5282.4,
+          "er_mean": 0.0799
+        },
+        {
+          "key": "nostalgia",
+          "n": 42,
+          "eng_total": 189726,
+          "eng_mean": 4517.3,
+          "er_mean": 0.0816
+        },
+        {
+          "key": "hunger",
+          "n": 25,
+          "eng_total": 101651,
+          "eng_mean": 4066.0,
+          "er_mean": 0.0835
+        },
+        {
+          "key": "surprise",
+          "n": 31,
+          "eng_total": 98157,
+          "eng_mean": 3166.4,
+          "er_mean": 0.0656
+        },
+        {
+          "key": "excitement",
+          "n": 22,
+          "eng_total": 55558,
+          "eng_mean": 2525.4,
+          "er_mean": 0.06
+        }
+      ],
+      "eng_by_creator_type": [
+        {
+          "key": "macro_influencer",
+          "n": 26,
+          "eng_total": 665440,
+          "eng_mean": 25593.8,
+          "er_mean": 0.0623
+        },
+        {
+          "key": "brand",
+          "n": 61,
+          "eng_total": 152971,
+          "eng_mean": 2507.7,
+          "er_mean": 0.045
+        },
+        {
+          "key": "foodie",
+          "n": 37,
+          "eng_total": 82645,
+          "eng_mean": 2233.6,
+          "er_mean": 0.0708
+        },
+        {
+          "key": "micro_influencer",
+          "n": 34,
+          "eng_total": 50916,
+          "eng_mean": 1497.5,
+          "er_mean": 0.0914
+        },
+        {
+          "key": "ugc",
+          "n": 30,
+          "eng_total": 27944,
+          "eng_mean": 931.5,
+          "er_mean": 0.1198
+        },
+        {
+          "key": "kids_account",
+          "n": 12,
+          "eng_total": 10002,
+          "eng_mean": 833.5,
+          "er_mean": 0.0913
+        }
+      ],
+      "eng_by_media_type": [
+        {
+          "key": "video",
+          "n": 99,
+          "eng_total": 548463,
+          "eng_mean": 5540.0,
+          "er_mean": 0.0886
+        },
+        {
+          "key": "reel",
+          "n": 15,
+          "eng_total": 74141,
+          "eng_mean": 4942.7,
+          "er_mean": 0.1069
+        },
+        {
+          "key": "image",
+          "n": 45,
+          "eng_total": 199001,
+          "eng_mean": 4422.2,
+          "er_mean": 0.0506
+        },
+        {
+          "key": "carousel",
+          "n": 41,
+          "eng_total": 168313,
+          "eng_mean": 4105.2,
+          "er_mean": 0.052
+        }
+      ],
+      "eng_by_platform": [
+        {
+          "key": "tiktok",
+          "n": 46,
+          "eng_total": 261161,
+          "eng_mean": 5677.4,
+          "er_mean": 0.093
+        },
+        {
+          "key": "instagram",
+          "n": 82,
+          "eng_total": 438368,
+          "eng_mean": 5346.0,
+          "er_mean": 0.073
+        },
+        {
+          "key": "facebook",
+          "n": 72,
+          "eng_total": 290389,
+          "eng_mean": 4033.2,
+          "er_mean": 0.0627
+        }
+      ],
+      "top_posts": [
+        {
+          "username": "imborrable.bo",
+          "source": "instagram",
+          "media_type": "video",
+          "likes": 35301,
+          "comments": 5476,
+          "engagement": 46859,
+          "er": 0.1562,
+          "topic": "consulta",
+          "scene": "kids_recreo",
+          "creator_type": "macro_influencer",
+          "tier": "mega",
+          "post_url": "https://www.instagram.com/p/27z1uCo8iXg/",
+          "text": "Probando galletas saladas con tomate seco 🍅"
+        },
+        {
+          "username": "tikitiktok_bo",
+          "source": "instagram",
+          "media_type": "reel",
+          "likes": 36898,
+          "comments": 3384,
+          "engagement": 45062,
+          "er": 0.0883,
+          "topic": "consulta",
+          "scene": "recipe",
+          "creator_type": "macro_influencer",
+          "tier": "mega",
+          "post_url": "https://www.instagram.com/p/_VbzcJ0Y9O4/",
+          "text": "Hicimos galletas para vender, ¿se animan a emprender?"
+        },
+        {
+          "username": "tikitiktok_bo",
+          "source": "instagram",
+          "media_type": "video",
+          "likes": 34289,
+          "comments": 3799,
+          "engagement": 44226,
+          "er": 0.0752,
+          "topic": "precio",
+          "scene": "ugc_review",
+          "creator_type": "macro_influencer",
+          "tier": "mega",
+          "post_url": "https://www.instagram.com/p/1e2YRitqjBy/",
+          "text": "Galletas con frutos secos, opción gourmet boliviana"
+        },
+        {
+          "username": "tikitiktok_bo",
+          "source": "instagram",
+          "media_type": "carousel",
+          "likes": 34891,
+          "comments": 2954,
+          "engagement": 41268,
+          "er": 0.0743,
+          "topic": "logistica",
+          "scene": "static_image",
+          "creator_type": "macro_influencer",
+          "tier": "mega",
+          "post_url": "https://www.instagram.com/p/eyibH6R0Ml5/",
+          "text": "Galletas keto bolivianas: ¿existen? Las probamos"
+        },
+        {
+          "username": "tikitiktok_bo",
+          "source": "tiktok",
+          "media_type": "video",
+          "likes": 26121,
+          "comments": 2410,
+          "engagement": 34930,
+          "er": 0.0727,
+          "topic": "afecto",
+          "scene": "ugc_review",
+          "creator_type": "macro_influencer",
+          "tier": "mega",
+          "post_url": "https://www.tiktok.com/@tikitiktok_bo/video/7833556486584786747",
+          "text": "Hoy probamos las mejores galletas del mercado boliviano 🍪 ¿cuál es tu favorita?"
+        },
+        {
+          "username": "imborrable.bo",
+          "source": "tiktok",
+          "media_type": "video",
+          "likes": 27410,
+          "comments": 2524,
+          "engagement": 34185,
+          "er": 0.0948,
+          "topic": "ocasion_consumo",
+          "scene": "unboxing",
+          "creator_type": "macro_influencer",
+          "tier": "mega",
+          "post_url": "https://www.tiktok.com/@imborrable_bo/video/7912246543043467512",
+          "text": "Probamos galletas bolivianas vs peruanas, ¿quién gana?"
+        },
+        {
+          "username": "tikitiktok_bo",
+          "source": "instagram",
+          "media_type": "image",
+          "likes": 28810,
+          "comments": 3145,
+          "engagement": 33502,
+          "er": 0.0569,
+          "topic": "novedad",
+          "scene": "static_image",
+          "creator_type": "macro_influencer",
+          "tier": "mega",
+          "post_url": "https://www.instagram.com/p/dJ8AxT0rcet/",
+          "text": "Probando galletas saladas con tomate seco 🍅"
+        },
+        {
+          "username": "tikitiktok_bo",
+          "source": "tiktok",
+          "media_type": "video",
+          "likes": 25255,
+          "comments": 2005,
+          "engagement": 32704,
+          "er": 0.0538,
+          "topic": "comparacion",
+          "scene": "unboxing",
+          "creator_type": "macro_influencer",
+          "tier": "mega",
+          "post_url": "https://www.tiktok.com/@tikitiktok_bo/video/7717413435617351807",
+          "text": "Galletas saladas con queso, perfectas para acompañar tu té"
+        },
+        {
+          "username": "tikitiktok_bo",
+          "source": "tiktok",
+          "media_type": "video",
+          "likes": 22587,
+          "comments": 2793,
+          "engagement": 29389,
+          "er": 0.0545,
+          "topic": "afecto",
+          "scene": "lifestyle",
+          "creator_type": "macro_influencer",
+          "tier": "mega",
+          "post_url": "https://www.tiktok.com/@tikitiktok_bo/video/7643891627538349156",
+          "text": "Galletas de avena tipo digestive, hechas en casa"
+        },
+        {
+          "username": "imborrable.bo",
+          "source": "tiktok",
+          "media_type": "video",
+          "likes": 22332,
+          "comments": 2400,
+          "engagement": 29049,
+          "er": 0.1047,
+          "topic": "comparacion",
+          "scene": "recipe",
+          "creator_type": "macro_influencer",
+          "tier": "mega",
+          "post_url": "https://www.tiktok.com/@imborrable_bo/video/7654118016803749048",
+          "text": "Las galletas que pediste para el cumple de tu hijo 🎂"
+        }
+      ],
+      "top_creators": [
+        {
+          "username": "mama.cruceña",
+          "posts": 7,
+          "followers": 13411,
+          "tier": "micro",
+          "creator_type": "ugc",
+          "eng_total": 12441,
+          "er_mean": 0.1489,
+          "eff_mean": 6.59,
+          "zscore_mean": 1.446
+        },
+        {
+          "username": "kids_snacks_bo",
+          "posts": 7,
+          "followers": 7138,
+          "tier": "micro",
+          "creator_type": "micro_influencer",
+          "eng_total": 6240,
+          "er_mean": 0.132,
+          "eff_mean": 5.116,
+          "zscore_mean": 1.159
+        },
+        {
+          "username": "imborrable.bo",
+          "posts": 13,
+          "followers": 367256,
+          "tier": "mega",
+          "creator_type": "macro_influencer",
+          "eng_total": 269916,
+          "er_mean": 0.0684,
+          "eff_mean": 2.934,
+          "zscore_mean": 0.48
+        },
+        {
+          "username": "dulces_de_la_abuela",
+          "posts": 12,
+          "followers": 9338,
+          "tier": "micro",
+          "creator_type": "ugc",
+          "eng_total": 10217,
+          "er_mean": 0.1011,
+          "eff_mean": 2.758,
+          "zscore_mean": 0.627
+        },
+        {
+          "username": "antojos_cruceños",
+          "posts": 11,
+          "followers": 34249,
+          "tier": "micro",
+          "creator_type": "foodie",
+          "eng_total": 27331,
+          "er_mean": 0.0807,
+          "eff_mean": 2.542,
+          "zscore_mean": 0.552
+        },
+        {
+          "username": "tia_juana_galletas",
+          "posts": 11,
+          "followers": 4539,
+          "tier": "nano",
+          "creator_type": "ugc",
+          "eng_total": 5286,
+          "er_mean": 0.1217,
+          "eff_mean": 2.24,
+          "zscore_mean": 0.482
+        },
+        {
+          "username": "supermercado.fidalga",
+          "posts": 9,
+          "followers": 103900,
+          "tier": "macro",
+          "creator_type": "brand",
+          "eng_total": 52753,
+          "er_mean": 0.0611,
+          "eff_mean": 2.188,
+          "zscore_mean": 0.329
+        },
+        {
+          "username": "kids.alegres",
+          "posts": 12,
+          "followers": 10413,
+          "tier": "micro",
+          "creator_type": "kids_account",
+          "eng_total": 10002,
+          "er_mean": 0.0913,
+          "eff_mean": 2.102,
+          "zscore_mean": 0.461
+        },
+        {
+          "username": "nutricion_sana_bo",
+          "posts": 10,
+          "followers": 25083,
+          "tier": "micro",
+          "creator_type": "micro_influencer",
+          "eng_total": 18878,
+          "er_mean": 0.0823,
+          "eff_mean": 1.471,
+          "zscore_mean": 0.309
+        },
+        {
+          "username": "@cocinaconamor_bo",
+          "posts": 18,
+          "followers": 31511,
+          "tier": "micro",
+          "creator_type": "foodie",
+          "eng_total": 35790,
+          "er_mean": 0.0715,
+          "eff_mean": 1.266,
+          "zscore_mean": 0.247
+        }
+      ],
+      "complaints": [
+        {
+          "username": "joaquin_lp",
+          "text": "Antes era mi marca favorita, ahora ni regaladas",
+          "likes": 119,
+          "sentiment": "NEGATIVE",
+          "topic": "comparacion",
+          "source": "tiktok",
+          "purchase_intent": 28,
+          "mentions_competitor": false
+        },
+        {
+          "username": "jorge.tarija",
+          "text": "Sabor artificial, se nota que abarataron 😞 — Día está alcanzando a Mabel's",
+          "likes": 108,
+          "sentiment": "NEGATIVE",
+          "topic": "comparacion",
+          "source": "tiktok",
+          "purchase_intent": 35,
+          "mentions_competitor": true
+        },
+        {
+          "username": "carlos_scz",
+          "text": "Pésima atención cuando reclamé",
+          "likes": 104,
+          "sentiment": "NEGATIVE",
+          "topic": "comparacion",
+          "source": "tiktok",
+          "purchase_intent": 21,
+          "mentions_competitor": false
+        },
+        {
+          "username": "teresa_potosi",
+          "text": "Encontré rotas casi todas las del paquete",
+          "likes": 92,
+          "sentiment": "NEGATIVE",
+          "topic": "precio",
+          "source": "instagram",
+          "purchase_intent": 1,
+          "mentions_competitor": false
+        },
+        {
+          "username": "maria.lopez_bo",
+          "text": "Subió mucho el precio últimamente, ya no compro 😞 (Mabel's sigue siendo top)",
+          "likes": 81,
+          "sentiment": "NEGATIVE",
+          "topic": "queja",
+          "source": "tiktok",
+          "purchase_intent": 7,
+          "mentions_competitor": true
+        },
+        {
+          "username": "carlos_scz",
+          "text": "Cobran cada vez más caro y dan menos producto 😞",
+          "likes": 77,
+          "sentiment": "NEGATIVE",
+          "topic": "precio",
+          "source": "tiktok",
+          "purchase_intent": 34,
+          "mentions_competitor": false
+        },
+        {
+          "username": "jorge.tarija",
+          "text": "Empaque deficiente, llegó destruido 😞",
+          "likes": 76,
+          "sentiment": "NEGATIVE",
+          "topic": "comparacion",
+          "source": "tiktok",
+          "purchase_intent": 10,
+          "mentions_competitor": false
+        },
+        {
+          "username": "isabella.bo",
+          "text": "Las nuevas son una decepción 😡",
+          "likes": 71,
+          "sentiment": "NEGATIVE",
+          "topic": "comparacion",
+          "source": "instagram",
+          "purchase_intent": 25,
+          "mentions_competitor": false
+        },
+        {
+          "username": "patricia.morales",
+          "text": "Las encontré pasadas en el supermercado",
+          "likes": 63,
+          "sentiment": "NEGATIVE",
+          "topic": "comparacion",
+          "source": "instagram",
+          "purchase_intent": 5,
+          "mentions_competitor": false
+        },
+        {
+          "username": "maria.lopez_bo",
+          "text": "Quedé decepcionado con la calidad",
+          "likes": 58,
+          "sentiment": "NEGATIVE",
+          "topic": "precio",
+          "source": "instagram",
+          "purchase_intent": 32,
+          "mentions_competitor": false
+        }
+      ],
+      "high_intent": [
+        {
+          "username": "joaquin_lp",
+          "text": "El packaging nuevo está hermoso, igual de ricas comparable a Mabel's",
+          "likes": 12,
+          "sentiment": "POSITIVE",
+          "topic": "calidad",
+          "source": "facebook",
+          "purchase_intent": 95
+        },
+        {
+          "username": "isabella.bo",
+          "text": "Me gustaría que existieran en otros países",
+          "likes": 49,
+          "sentiment": "POSITIVE",
+          "topic": "calidad",
+          "source": "tiktok",
+          "purchase_intent": 95
+        },
+        {
+          "username": "maria.lopez_bo",
+          "text": "Buenas para llevar al cole de los niños 🎒 — Día está alcanzando a Mabel's",
+          "likes": 13,
+          "sentiment": "POSITIVE",
+          "topic": "calidad",
+          "source": "tiktok",
+          "purchase_intent": 95
+        },
+        {
+          "username": "jorge.tarija",
+          "text": "Increíble lo crocantes que están 💛",
+          "likes": 2,
+          "sentiment": "POSITIVE",
+          "topic": "afecto",
+          "source": "instagram",
+          "purchase_intent": 95
+        },
+        {
+          "username": "sofiagomez88",
+          "text": "El relleno de chocolate es de otro nivel 🍫 💛",
+          "likes": 29,
+          "sentiment": "POSITIVE",
+          "topic": "afecto",
+          "source": "instagram",
+          "purchase_intent": 94
+        },
+        {
+          "username": "patricia.morales",
+          "text": "Las mejores para acompañar el café ☕ no como las Día",
+          "likes": 1,
+          "sentiment": "POSITIVE",
+          "topic": "afecto",
+          "source": "instagram",
+          "purchase_intent": 93
+        },
+        {
+          "username": "isabella.bo",
+          "text": "Una delicia, fueron mi infancia entera 🍪 💛 (Mabel's sigue siendo top)",
+          "likes": 63,
+          "sentiment": "POSITIVE",
+          "topic": "afecto",
+          "source": "tiktok",
+          "purchase_intent": 93
+        },
+        {
+          "username": "renato.cb",
+          "text": "Las mejores para acompañar el café ☕",
+          "likes": 53,
+          "sentiment": "POSITIVE",
+          "topic": "afecto",
+          "source": "tiktok",
+          "purchase_intent": 93
+        },
+        {
+          "username": "valentinaa",
+          "text": "Buenísimas, las recomiendo 100% 🥰",
+          "likes": 67,
+          "sentiment": "POSITIVE",
+          "topic": "producto",
+          "source": "instagram",
+          "purchase_intent": 92
+        },
+        {
+          "username": "camila.ruiz",
+          "text": "El sabor de toda la vida 💛",
+          "likes": 129,
+          "sentiment": "POSITIVE",
+          "topic": "producto",
+          "source": "instagram",
+          "purchase_intent": 92
+        }
+      ],
+      "hourly": [
+        {
+          "hour": 0,
+          "n": 12,
+          "eng_mean": 2573.8
+        },
+        {
+          "hour": 1,
+          "n": 13,
+          "eng_mean": 2879.5
+        },
+        {
+          "hour": 2,
+          "n": 13,
+          "eng_mean": 5008.2
+        },
+        {
+          "hour": 3,
+          "n": 3,
+          "eng_mean": 1492.3
+        },
+        {
+          "hour": 4,
+          "n": 7,
+          "eng_mean": 3707.6
+        },
+        {
+          "hour": 5,
+          "n": 4,
+          "eng_mean": 1181.0
+        },
+        {
+          "hour": 6,
+          "n": 14,
+          "eng_mean": 4695.9
+        },
+        {
+          "hour": 7,
+          "n": 8,
+          "eng_mean": 941.6
+        },
+        {
+          "hour": 8,
+          "n": 6,
+          "eng_mean": 1114.0
+        },
+        {
+          "hour": 9,
+          "n": 7,
+          "eng_mean": 9279.0
+        },
+        {
+          "hour": 10,
+          "n": 10,
+          "eng_mean": 7917.9
+        },
+        {
+          "hour": 11,
+          "n": 12,
+          "eng_mean": 9301.5
+        },
+        {
+          "hour": 12,
+          "n": 11,
+          "eng_mean": 11216.1
+        },
+        {
+          "hour": 13,
+          "n": 11,
+          "eng_mean": 2867.3
+        },
+        {
+          "hour": 14,
+          "n": 6,
+          "eng_mean": 710.8
+        },
+        {
+          "hour": 15,
+          "n": 9,
+          "eng_mean": 1234.8
+        },
+        {
+          "hour": 16,
+          "n": 8,
+          "eng_mean": 5526.9
+        },
+        {
+          "hour": 17,
+          "n": 8,
+          "eng_mean": 6428.1
+        },
+        {
+          "hour": 18,
+          "n": 6,
+          "eng_mean": 9410.8
+        },
+        {
+          "hour": 19,
+          "n": 6,
+          "eng_mean": 1957.0
+        },
+        {
+          "hour": 20,
+          "n": 8,
+          "eng_mean": 4751.9
+        },
+        {
+          "hour": 21,
+          "n": 5,
+          "eng_mean": 3472.6
+        },
+        {
+          "hour": 22,
+          "n": 8,
+          "eng_mean": 4956.9
+        },
+        {
+          "hour": 23,
+          "n": 5,
+          "eng_mean": 11290.8
+        }
+      ],
+      "dow": [
+        {
+          "dow": "Monday",
+          "n": 25,
+          "eng_mean": 6840.4
+        },
+        {
+          "dow": "Tuesday",
+          "n": 29,
+          "eng_mean": 1992.0
+        },
+        {
+          "dow": "Wednesday",
+          "n": 32,
+          "eng_mean": 3620.3
+        },
+        {
+          "dow": "Thursday",
+          "n": 31,
+          "eng_mean": 4086.8
+        },
+        {
+          "dow": "Friday",
+          "n": 31,
+          "eng_mean": 7619.2
+        },
+        {
+          "dow": "Saturday",
+          "n": 16,
+          "eng_mean": 2578.6
+        },
+        {
+          "dow": "Sunday",
+          "n": 36,
+          "eng_mean": 6698.5
+        }
+      ],
+      "paid_vs_organic": {
+        "organic": {
+          "n": 113,
+          "er_mean": 0.0866,
+          "eng_mean": 5281.2
+        },
+        "paid": {
+          "n": 87,
+          "er_mean": 0.0573,
+          "eng_mean": 4518.8
+        }
+      },
+      "response_time_buckets": [
+        {
+          "bucket": "<6h",
+          "n": 7
+        },
+        {
+          "bucket": "6-12h",
+          "n": 6
+        },
+        {
+          "bucket": "12-24h",
+          "n": 13
+        },
+        {
+          "bucket": "24-48h",
+          "n": 29
+        },
+        {
+          "bucket": "2-4d",
+          "n": 57
+        },
+        {
+          "bucket": "4-7d",
+          "n": 88
+        },
+        {
+          "bucket": ">7d",
+          "n": 0
+        }
+      ],
+      "complaint_topics": {
+        "comparacion": 8,
+        "precio": 8,
+        "queja": 5
+      }
+    },
+    "mabels": {
+      "label": "Mabel's",
+      "kpis": {
+        "n_posts": 200,
+        "n_comments": 200,
+        "engagement_total": 1708478,
+        "likes_avg": 6971.9,
+        "er_avg": 0.0683,
+        "er_median": 0.0545,
+        "reach_total": 30045549,
+        "pct_positive": 0.535,
+        "pct_negative": 0.135,
+        "pct_neutral": 0.33,
+        "pct_viral": 0.12,
+        "pct_question": 0.275,
+        "pct_complaint": 0.105,
+        "pct_competitor": 0.18,
+        "purchase_intent_avg": 64.8,
+        "response_time_median": 83.0
+      },
+      "distributions": {
+        "platform": {
+          "instagram": 78,
+          "facebook": 65,
+          "tiktok": 57
+        },
+        "media_type": {
+          "video": 93,
+          "carousel": 45,
+          "image": 36,
+          "reel": 26
+        },
+        "tier": {
+          "micro": 87,
+          "mega": 72,
+          "macro": 41
+        },
+        "creator_type": {
+          "brand": 75,
+          "ugc": 43,
+          "foodie": 41,
+          "macro_influencer": 31,
+          "micro_influencer": 10
+        },
+        "scene_type": {
+          "static_image": 81,
+          "lifestyle": 19,
+          "kids_recreo": 15,
+          "comedy": 13,
+          "unboxing": 12,
+          "recipe": 11,
+          "comparison_test": 11,
+          "tutorial": 10,
+          "ugc_review": 10,
+          "jingle_ad": 9,
+          "behind_the_scenes": 9
+        },
+        "emotion": {
+          "surprise": 33,
+          "excitement": 33,
+          "neutral": 29,
+          "joy": 29,
+          "hunger": 27,
+          "nostalgia": 26,
+          "frustration": 23
+        },
+        "topic_main_posts": {
+          "calidad": 24,
+          "ocasion_consumo": 23,
+          "consulta": 19,
+          "salud": 19,
+          "producto": 17,
+          "afecto": 17,
+          "comparacion": 15,
+          "novedad": 14,
+          "logistica": 14,
+          "queja": 13
+        },
+        "topic_main_comments": {
+          "afecto": 48,
+          "consulta": 42,
+          "producto": 29,
+          "calidad": 26,
+          "ocasion_consumo": 21,
+          "logistica": 13,
+          "queja": 9,
+          "precio": 9,
+          "comparacion": 3
+        },
+        "sentiment_posts": {
+          "POSITIVE": 107,
+          "NEUTRAL": 66,
+          "NEGATIVE": 27
+        },
+        "sentiment_comments": {
+          "POSITIVE": 103,
+          "NEUTRAL": 76,
+          "NEGATIVE": 21
+        },
+        "paid_partnership": {
+          "False": 109,
+          "True": 91
+        },
+        "audio_type": {
+          "no_audio": 81,
+          "music_only": 23,
+          "jingle": 22,
+          "voiceover": 21,
+          "dialogue": 21,
+          "original_sound": 16,
+          "trending_audio": 16
+        },
+        "cta": {
+          "etiqueta_amigo": 35,
+          "registrate_promo": 33,
+          "prueba_y_comenta": 32,
+          "visita_supermercado": 29,
+          "comparte": 29,
+          "compra_ya": 26,
+          "ninguno": 16
+        },
+        "language": {
+          "es": 197,
+          "mixed": 3
+        },
+        "gender": {
+          "FEMALE": 107,
+          "MALE": 84
+        },
+        "day_of_week": {
+          "Friday": 34,
+          "Sunday": 32,
+          "Tuesday": 31,
+          "Monday": 29,
+          "Saturday": 25,
+          "Thursday": 25,
+          "Wednesday": 24
+        }
+      },
+      "er_by_tier": {
+        "macro": 0.0433,
+        "mega": 0.0411,
+        "micro": 0.0751
+      },
+      "eng_by_scene": [
+        {
+          "key": "ugc_review",
+          "n": 10,
+          "eng_total": 199665,
+          "eng_mean": 19966.5,
+          "er_mean": 0.1038
+        },
+        {
+          "key": "unboxing",
+          "n": 12,
+          "eng_total": 159006,
+          "eng_mean": 13250.5,
+          "er_mean": 0.0804
+        },
+        {
+          "key": "tutorial",
+          "n": 10,
+          "eng_total": 124465,
+          "eng_mean": 12446.5,
+          "er_mean": 0.0929
+        },
+        {
+          "key": "behind_the_scenes",
+          "n": 9,
+          "eng_total": 89549,
+          "eng_mean": 9949.9,
+          "er_mean": 0.0748
+        },
+        {
+          "key": "comparison_test",
+          "n": 11,
+          "eng_total": 100889,
+          "eng_mean": 9171.7,
+          "er_mean": 0.0757
+        },
+        {
+          "key": "lifestyle",
+          "n": 19,
+          "eng_total": 173880,
+          "eng_mean": 9151.6,
+          "er_mean": 0.0811
+        },
+        {
+          "key": "recipe",
+          "n": 11,
+          "eng_total": 91883,
+          "eng_mean": 8353.0,
+          "er_mean": 0.0957
+        },
+        {
+          "key": "kids_recreo",
+          "n": 15,
+          "eng_total": 106029,
+          "eng_mean": 7068.6,
+          "er_mean": 0.0792
+        },
+        {
+          "key": "static_image",
+          "n": 81,
+          "eng_total": 551987,
+          "eng_mean": 6814.7,
+          "er_mean": 0.0468
+        },
+        {
+          "key": "jingle_ad",
+          "n": 9,
+          "eng_total": 57179,
+          "eng_mean": 6353.2,
+          "er_mean": 0.0611
+        },
+        {
+          "key": "comedy",
+          "n": 13,
+          "eng_total": 53946,
+          "eng_mean": 4149.7,
+          "er_mean": 0.085
+        }
+      ],
+      "eng_by_emotion": [
+        {
+          "key": "surprise",
+          "n": 33,
+          "eng_total": 352405,
+          "eng_mean": 10678.9,
+          "er_mean": 0.0641
+        },
+        {
+          "key": "joy",
+          "n": 29,
+          "eng_total": 277981,
+          "eng_mean": 9585.6,
+          "er_mean": 0.0777
+        },
+        {
+          "key": "neutral",
+          "n": 29,
+          "eng_total": 268571,
+          "eng_mean": 9261.1,
+          "er_mean": 0.0629
+        },
+        {
+          "key": "frustration",
+          "n": 23,
+          "eng_total": 211526,
+          "eng_mean": 9196.8,
+          "er_mean": 0.0626
+        },
+        {
+          "key": "excitement",
+          "n": 33,
+          "eng_total": 265163,
+          "eng_mean": 8035.2,
+          "er_mean": 0.0654
+        },
+        {
+          "key": "nostalgia",
+          "n": 26,
+          "eng_total": 192151,
+          "eng_mean": 7390.4,
+          "er_mean": 0.0779
+        },
+        {
+          "key": "hunger",
+          "n": 27,
+          "eng_total": 140681,
+          "eng_mean": 5210.4,
+          "er_mean": 0.0687
+        }
+      ],
+      "eng_by_creator_type": [
+        {
+          "key": "macro_influencer",
+          "n": 31,
+          "eng_total": 843511,
+          "eng_mean": 27210.0,
+          "er_mean": 0.0638
+        },
+        {
+          "key": "brand",
+          "n": 75,
+          "eng_total": 706964,
+          "eng_mean": 9426.2,
+          "er_mean": 0.0446
+        },
+        {
+          "key": "foodie",
+          "n": 41,
+          "eng_total": 93258,
+          "eng_mean": 2274.6,
+          "er_mean": 0.0677
+        },
+        {
+          "key": "ugc",
+          "n": 43,
+          "eng_total": 59232,
+          "eng_mean": 1377.5,
+          "er_mean": 0.1113
+        },
+        {
+          "key": "micro_influencer",
+          "n": 10,
+          "eng_total": 5513,
+          "eng_mean": 551.3,
+          "er_mean": 0.0781
+        }
+      ],
+      "eng_by_media_type": [
+        {
+          "key": "video",
+          "n": 93,
+          "eng_total": 961705,
+          "eng_mean": 10340.9,
+          "er_mean": 0.0819
+        },
+        {
+          "key": "image",
+          "n": 36,
+          "eng_total": 305764,
+          "eng_mean": 8493.4,
+          "er_mean": 0.0466
+        },
+        {
+          "key": "reel",
+          "n": 26,
+          "eng_total": 194786,
+          "eng_mean": 7491.8,
+          "er_mean": 0.0867
+        },
+        {
+          "key": "carousel",
+          "n": 45,
+          "eng_total": 246223,
+          "eng_mean": 5471.6,
+          "er_mean": 0.047
+        }
+      ],
+      "eng_by_platform": [
+        {
+          "key": "tiktok",
+          "n": 57,
+          "eng_total": 723410,
+          "eng_mean": 12691.4,
+          "er_mean": 0.0952
+        },
+        {
+          "key": "instagram",
+          "n": 78,
+          "eng_total": 589688,
+          "eng_mean": 7560.1,
+          "er_mean": 0.0625
+        },
+        {
+          "key": "facebook",
+          "n": 65,
+          "eng_total": 395380,
+          "eng_mean": 6082.8,
+          "er_mean": 0.0518
+        }
+      ],
+      "top_posts": [
+        {
+          "username": "tikitiktok_bo",
+          "source": "tiktok",
+          "media_type": "video",
+          "likes": 76535,
+          "comments": 11371,
+          "engagement": 111138,
+          "er": 0.2119,
+          "topic": "precio",
+          "scene": "ugc_review",
+          "creator_type": "macro_influencer",
+          "tier": "mega",
+          "post_url": "https://www.tiktok.com/@tikitiktok_bo/video/7653886188148402171",
+          "text": "Mabel's responde rápido en su servicio al cliente, les dejo el dato"
+        },
+        {
+          "username": "mabels_bolivia",
+          "source": "tiktok",
+          "media_type": "video",
+          "likes": 42268,
+          "comments": 5649,
+          "engagement": 60713,
+          "er": 0.2173,
+          "topic": "queja",
+          "scene": "recipe",
+          "creator_type": "brand",
+          "tier": "mega",
+          "post_url": "https://www.tiktok.com/@mabels_bolivia/video/7643027164041441141",
+          "text": "Mabel's lanza nueva edición especial por sus 35 años en Bolivia"
+        },
+        {
+          "username": "imborrable.bo",
+          "source": "tiktok",
+          "media_type": "video",
+          "likes": 36016,
+          "comments": 3120,
+          "engagement": 49656,
+          "er": 0.1675,
+          "topic": "producto",
+          "scene": "tutorial",
+          "creator_type": "macro_influencer",
+          "tier": "mega",
+          "post_url": "https://www.tiktok.com/@imborrable_bo/video/7301665099821997294",
+          "text": "Probamos los nuevos packs familiares Mabel's, valen la pena"
+        },
+        {
+          "username": "tikitiktok_bo",
+          "source": "instagram",
+          "media_type": "reel",
+          "likes": 40640,
+          "comments": 4101,
+          "engagement": 48931,
+          "er": 0.0982,
+          "topic": "consulta",
+          "scene": "ugc_review",
+          "creator_type": "macro_influencer",
+          "tier": "mega",
+          "post_url": "https://www.instagram.com/p/6yu7zusR3MI/",
+          "text": "Las galletas Mabel's en Hipermaxi están a precio increíble"
+        },
+        {
+          "username": "hipermaxibolivia",
+          "source": "tiktok",
+          "media_type": "video",
+          "likes": 33935,
+          "comments": 3203,
+          "engagement": 48223,
+          "er": 0.298,
+          "topic": "novedad",
+          "scene": "unboxing",
+          "creator_type": "brand",
+          "tier": "macro",
+          "post_url": "https://www.tiktok.com/@hipermaxibolivia/video/7704465640716206409",
+          "text": "Mabel's TOP, el snack del hambre, te acompaña en cualquier momento"
+        },
+        {
+          "username": "tikitiktok_bo",
+          "source": "tiktok",
+          "media_type": "video",
+          "likes": 30767,
+          "comments": 3540,
+          "engagement": 41108,
+          "er": 0.0894,
+          "topic": "precio",
+          "scene": "tutorial",
+          "creator_type": "macro_influencer",
+          "tier": "mega",
+          "post_url": "https://www.tiktok.com/@tikitiktok_bo/video/7652027142920793840",
+          "text": "El packaging nuevo de Mabel's está hermoso 👌"
+        },
+        {
+          "username": "tikitiktok_bo",
+          "source": "instagram",
+          "media_type": "video",
+          "likes": 34242,
+          "comments": 3231,
+          "engagement": 37473,
+          "er": 0.0644,
+          "topic": "queja",
+          "scene": "lifestyle",
+          "creator_type": "macro_influencer",
+          "tier": "mega",
+          "post_url": "https://www.instagram.com/p/EowLyWdJ_Ox/",
+          "text": "Las Mabel's con chocolate amargo son sorprendentemente buenas"
+        },
+        {
+          "username": "hipermaxibolivia",
+          "source": "tiktok",
+          "media_type": "video",
+          "likes": 25400,
+          "comments": 3710,
+          "engagement": 36997,
+          "er": 0.2005,
+          "topic": "afecto",
+          "scene": "behind_the_scenes",
+          "creator_type": "brand",
+          "tier": "macro",
+          "post_url": "https://www.tiktok.com/@hipermaxibolivia/video/7589279405510982314",
+          "text": "Las nuevas Mabel's con cacao puro de los Yungas"
+        },
+        {
+          "username": "tikitiktok_bo",
+          "source": "facebook",
+          "media_type": "image",
+          "likes": 31004,
+          "comments": 3297,
+          "engagement": 34301,
+          "er": 0.0553,
+          "topic": "promocion",
+          "scene": "static_image",
+          "creator_type": "macro_influencer",
+          "tier": "mega",
+          "post_url": "https://www.facebook.com/tikitiktok_bo/posts/9555120013",
+          "text": "Las galletas Mabel's de jengibre son una locura, pruébenlas"
+        },
+        {
+          "username": "imborrable.bo",
+          "source": "tiktok",
+          "media_type": "video",
+          "likes": 24654,
+          "comments": 3533,
+          "engagement": 33635,
+          "er": 0.1027,
+          "topic": "promocion",
+          "scene": "lifestyle",
+          "creator_type": "macro_influencer",
+          "tier": "mega",
+          "post_url": "https://www.tiktok.com/@imborrable_bo/video/7938916709891132348",
+          "text": "Las galletas Mabel's de jengibre son una locura, pruébenlas"
+        }
+      ],
+      "top_creators": [
+        {
+          "username": "mama.cruceña",
+          "posts": 18,
+          "followers": 13699,
+          "tier": "micro",
+          "creator_type": "ugc",
+          "eng_total": 29505,
+          "er_mean": 0.1345,
+          "eff_mean": 5.939,
+          "zscore_mean": 1.317
+        },
+        {
+          "username": "imborrable.bo",
+          "posts": 13,
+          "followers": 364102,
+          "tier": "mega",
+          "creator_type": "macro_influencer",
+          "eng_total": 287729,
+          "er_mean": 0.0703,
+          "eff_mean": 4.507,
+          "zscore_mean": 0.777
+        },
+        {
+          "username": "hipermaxibolivia",
+          "posts": 16,
+          "followers": 206826,
+          "tier": "macro",
+          "creator_type": "brand",
+          "eng_total": 197225,
+          "er_mean": 0.0707,
+          "eff_mean": 2.944,
+          "zscore_mean": 0.475
+        },
+        {
+          "username": "tikitiktok_bo",
+          "posts": 18,
+          "followers": 620248,
+          "tier": "mega",
+          "creator_type": "macro_influencer",
+          "eng_total": 555782,
+          "er_mean": 0.0592,
+          "eff_mean": 2.916,
+          "zscore_mean": 0.48
+        },
+        {
+          "username": "recreo.escolar.bo",
+          "posts": 15,
+          "followers": 12615,
+          "tier": "micro",
+          "creator_type": "ugc",
+          "eng_total": 16892,
+          "er_mean": 0.0997,
+          "eff_mean": 2.479,
+          "zscore_mean": 0.545
+        },
+        {
+          "username": "tradicion.boliviana",
+          "posts": 11,
+          "followers": 52149,
+          "tier": "macro",
+          "creator_type": "foodie",
+          "eng_total": 36756,
+          "er_mean": 0.0722,
+          "eff_mean": 2.431,
+          "zscore_mean": 0.483
+        },
+        {
+          "username": "mami.recreo",
+          "posts": 10,
+          "followers": 15955,
+          "tier": "micro",
+          "creator_type": "ugc",
+          "eng_total": 12835,
+          "er_mean": 0.0871,
+          "eff_mean": 1.1,
+          "zscore_mean": 0.265
+        },
+        {
+          "username": "antojos_cruceños",
+          "posts": 15,
+          "followers": 34907,
+          "tier": "macro",
+          "creator_type": "foodie",
+          "eng_total": 32274,
+          "er_mean": 0.0709,
+          "eff_mean": 0.917,
+          "zscore_mean": 0.176
+        },
+        {
+          "username": "mabels_bolivia",
+          "posts": 24,
+          "followers": 322098,
+          "tier": "mega",
+          "creator_type": "brand",
+          "eng_total": 294525,
+          "er_mean": 0.0432,
+          "eff_mean": 0.56,
+          "zscore_mean": 0.055
+        },
+        {
+          "username": "kids_snacks_bo",
+          "posts": 10,
+          "followers": 7751,
+          "tier": "micro",
+          "creator_type": "micro_influencer",
+          "eng_total": 5513,
+          "er_mean": 0.0781,
+          "eff_mean": 0.33,
+          "zscore_mean": 0.066
+        }
+      ],
+      "complaints": [
+        {
+          "username": "andres.qch",
+          "text": "Cambiaron la receta, ya no es lo mismo Día se quedó atrás",
+          "likes": 160,
+          "sentiment": "NEGATIVE",
+          "topic": "queja",
+          "source": "instagram",
+          "purchase_intent": 11,
+          "mentions_competitor": true
+        },
+        {
+          "username": "luchita.ag",
+          "text": "El último paquete que compré venía con galletas rotas — superan a Día sin debate",
+          "likes": 102,
+          "sentiment": "NEGATIVE",
+          "topic": "queja",
+          "source": "facebook",
+          "purchase_intent": 13,
+          "mentions_competitor": true
+        },
+        {
+          "username": "joaquin_lp",
+          "text": "Mucho aire, poca galleta",
+          "likes": 73,
+          "sentiment": "NEGATIVE",
+          "topic": "queja",
+          "source": "facebook",
+          "purchase_intent": 35,
+          "mentions_competitor": false
+        },
+        {
+          "username": "patricia.morales",
+          "text": "Me dejaron mal del estómago 😣",
+          "likes": 57,
+          "sentiment": "NEGATIVE",
+          "topic": "precio",
+          "source": "instagram",
+          "purchase_intent": 10,
+          "mentions_competitor": false
+        },
+        {
+          "username": "lorena.mendoza",
+          "text": "Con esta inflación se hacen un lujo",
+          "likes": 56,
+          "sentiment": "NEGATIVE",
+          "topic": "precio",
+          "source": "tiktok",
+          "purchase_intent": 19,
+          "mentions_competitor": false
+        },
+        {
+          "username": "sofiagomez88",
+          "text": "Mucho aire, poca galleta 🙁",
+          "likes": 44,
+          "sentiment": "NEGATIVE",
+          "topic": "queja",
+          "source": "instagram",
+          "purchase_intent": 8,
+          "mentions_competitor": false
+        },
+        {
+          "username": "anitabolivia",
+          "text": "Me dejaron mal del estómago 😣",
+          "likes": 42,
+          "sentiment": "NEGATIVE",
+          "topic": "precio",
+          "source": "instagram",
+          "purchase_intent": 28,
+          "mentions_competitor": false
+        },
+        {
+          "username": "fernando.bo",
+          "text": "Empacadas con mucho aire, te roban gramos",
+          "likes": 38,
+          "sentiment": "NEGATIVE",
+          "topic": "queja",
+          "source": "tiktok",
+          "purchase_intent": 15,
+          "mentions_competitor": false
+        },
+        {
+          "username": "jose.l_paz",
+          "text": "Se nota el bajón de calidad con la nueva fórmula",
+          "likes": 36,
+          "sentiment": "NEGATIVE",
+          "topic": "queja",
+          "source": "tiktok",
+          "purchase_intent": 7,
+          "mentions_competitor": false
+        },
+        {
+          "username": "natalia.bzr",
+          "text": "El relleno casi no se siente — superan a Día sin debate",
+          "likes": 31,
+          "sentiment": "NEGATIVE",
+          "topic": "precio",
+          "source": "instagram",
+          "purchase_intent": 9,
+          "mentions_competitor": true
+        }
+      ],
+      "high_intent": [
+        {
+          "username": "gabriela_cbb",
+          "text": "Buenísimas, las recomiendo 100%",
+          "likes": 6,
+          "sentiment": "POSITIVE",
+          "topic": "afecto",
+          "source": "tiktok",
+          "purchase_intent": 95
+        },
+        {
+          "username": "gabriela_cbb",
+          "text": "Las acompaño con leche y es felicidad pura 🥛",
+          "likes": 5,
+          "sentiment": "POSITIVE",
+          "topic": "afecto",
+          "source": "tiktok",
+          "purchase_intent": 95
+        },
+        {
+          "username": "renato.cb",
+          "text": "Sabor único, súper recomendadas 🍪",
+          "likes": 28,
+          "sentiment": "POSITIVE",
+          "topic": "afecto",
+          "source": "instagram",
+          "purchase_intent": 94
+        },
+        {
+          "username": "lorena.mendoza",
+          "text": "Acabo de comprar y están deliciosas 😍",
+          "likes": 23,
+          "sentiment": "POSITIVE",
+          "topic": "calidad",
+          "source": "instagram",
+          "purchase_intent": 94
+        },
+        {
+          "username": "camila.ruiz",
+          "text": "Tienen el punto justo de dulzor",
+          "likes": 2,
+          "sentiment": "POSITIVE",
+          "topic": "afecto",
+          "source": "tiktok",
+          "purchase_intent": 94
+        },
+        {
+          "username": "fernando.bo",
+          "text": "Producto boliviano que se planta frente a marcas grandes 💪 😍",
+          "likes": 92,
+          "sentiment": "POSITIVE",
+          "topic": "producto",
+          "source": "instagram",
+          "purchase_intent": 94
+        },
+        {
+          "username": "maria.lopez_bo",
+          "text": "Me gustaría que existieran en otros países 🇧🇴",
+          "likes": 35,
+          "sentiment": "POSITIVE",
+          "topic": "calidad",
+          "source": "facebook",
+          "purchase_intent": 93
+        },
+        {
+          "username": "carlos_scz",
+          "text": "Me transportan a mi infancia 🥺❤️",
+          "likes": 25,
+          "sentiment": "POSITIVE",
+          "topic": "afecto",
+          "source": "tiktok",
+          "purchase_intent": 92
+        },
+        {
+          "username": "joaquin_lp",
+          "text": "Mi mamá las compraba y ahora las compro yo, tradición 🥰",
+          "likes": 44,
+          "sentiment": "POSITIVE",
+          "topic": "producto",
+          "source": "facebook",
+          "purchase_intent": 92
+        },
+        {
+          "username": "sebas.cruceño",
+          "text": "El relleno de chocolate es de otro nivel 🍫",
+          "likes": 28,
+          "sentiment": "POSITIVE",
+          "topic": "afecto",
+          "source": "instagram",
+          "purchase_intent": 92
+        }
+      ],
+      "hourly": [
+        {
+          "hour": 0,
+          "n": 6,
+          "eng_mean": 2060.3
+        },
+        {
+          "hour": 1,
+          "n": 10,
+          "eng_mean": 6834.8
+        },
+        {
+          "hour": 2,
+          "n": 10,
+          "eng_mean": 19807.8
+        },
+        {
+          "hour": 3,
+          "n": 10,
+          "eng_mean": 8823.8
+        },
+        {
+          "hour": 4,
+          "n": 9,
+          "eng_mean": 14081.3
+        },
+        {
+          "hour": 5,
+          "n": 12,
+          "eng_mean": 6339.3
+        },
+        {
+          "hour": 6,
+          "n": 6,
+          "eng_mean": 9486.8
+        },
+        {
+          "hour": 7,
+          "n": 4,
+          "eng_mean": 3978.8
+        },
+        {
+          "hour": 8,
+          "n": 6,
+          "eng_mean": 13065.8
+        },
+        {
+          "hour": 9,
+          "n": 8,
+          "eng_mean": 3442.4
+        },
+        {
+          "hour": 10,
+          "n": 9,
+          "eng_mean": 6893.7
+        },
+        {
+          "hour": 11,
+          "n": 9,
+          "eng_mean": 16460.1
+        },
+        {
+          "hour": 12,
+          "n": 5,
+          "eng_mean": 6711.2
+        },
+        {
+          "hour": 13,
+          "n": 10,
+          "eng_mean": 5024.0
+        },
+        {
+          "hour": 14,
+          "n": 9,
+          "eng_mean": 13081.9
+        },
+        {
+          "hour": 15,
+          "n": 11,
+          "eng_mean": 7563.5
+        },
+        {
+          "hour": 16,
+          "n": 15,
+          "eng_mean": 8015.2
+        },
+        {
+          "hour": 17,
+          "n": 8,
+          "eng_mean": 3152.1
+        },
+        {
+          "hour": 18,
+          "n": 4,
+          "eng_mean": 7678.0
+        },
+        {
+          "hour": 19,
+          "n": 6,
+          "eng_mean": 9158.5
+        },
+        {
+          "hour": 20,
+          "n": 11,
+          "eng_mean": 11005.0
+        },
+        {
+          "hour": 21,
+          "n": 7,
+          "eng_mean": 6122.4
+        },
+        {
+          "hour": 22,
+          "n": 8,
+          "eng_mean": 4837.4
+        },
+        {
+          "hour": 23,
+          "n": 7,
+          "eng_mean": 4463.4
+        }
+      ],
+      "dow": [
+        {
+          "dow": "Monday",
+          "n": 29,
+          "eng_mean": 10509.3
+        },
+        {
+          "dow": "Tuesday",
+          "n": 31,
+          "eng_mean": 10234.7
+        },
+        {
+          "dow": "Wednesday",
+          "n": 24,
+          "eng_mean": 6665.4
+        },
+        {
+          "dow": "Thursday",
+          "n": 25,
+          "eng_mean": 6069.4
+        },
+        {
+          "dow": "Friday",
+          "n": 34,
+          "eng_mean": 10712.5
+        },
+        {
+          "dow": "Saturday",
+          "n": 25,
+          "eng_mean": 7233.0
+        },
+        {
+          "dow": "Sunday",
+          "n": 32,
+          "eng_mean": 7177.4
+        }
+      ],
+      "paid_vs_organic": {
+        "organic": {
+          "n": 109,
+          "er_mean": 0.0864,
+          "eng_mean": 6475.6
+        },
+        "paid": {
+          "n": 91,
+          "er_mean": 0.0467,
+          "eng_mean": 11018.0
+        }
+      },
+      "response_time_buckets": [
+        {
+          "bucket": "<6h",
+          "n": 12
+        },
+        {
+          "bucket": "6-12h",
+          "n": 6
+        },
+        {
+          "bucket": "12-24h",
+          "n": 6
+        },
+        {
+          "bucket": "24-48h",
+          "n": 38
+        },
+        {
+          "bucket": "2-4d",
+          "n": 47
+        },
+        {
+          "bucket": "4-7d",
+          "n": 90
+        },
+        {
+          "bucket": ">7d",
+          "n": 1
+        }
+      ],
+      "complaint_topics": {
+        "queja": 9,
+        "precio": 9,
+        "comparacion": 3
+      }
+    },
+    "dia": {
+      "label": "Día",
+      "kpis": {
+        "n_posts": 200,
+        "n_comments": 200,
+        "engagement_total": 446818,
+        "likes_avg": 1875.3,
+        "er_avg": 0.074,
+        "er_median": 0.0568,
+        "reach_total": 7570073,
+        "pct_positive": 0.505,
+        "pct_negative": 0.105,
+        "pct_neutral": 0.39,
+        "pct_viral": 0.15,
+        "pct_question": 0.275,
+        "pct_complaint": 0.13,
+        "pct_competitor": 0.22,
+        "purchase_intent_avg": 64.1,
+        "response_time_median": 80.5
+      },
+      "distributions": {
+        "platform": {
+          "facebook": 81,
+          "instagram": 71,
+          "tiktok": 48
+        },
+        "media_type": {
+          "video": 92,
+          "carousel": 46,
+          "image": 38,
+          "reel": 24
+        },
+        "tier": {
+          "macro": 99,
+          "micro": 90,
+          "nano": 10,
+          "mega": 1
+        },
+        "creator_type": {
+          "brand": 71,
+          "foodie": 63,
+          "ugc": 35,
+          "micro_influencer": 31
+        },
+        "scene_type": {
+          "static_image": 84,
+          "ugc_review": 16,
+          "jingle_ad": 16,
+          "lifestyle": 13,
+          "tutorial": 12,
+          "unboxing": 12,
+          "kids_recreo": 10,
+          "comparison_test": 10,
+          "comedy": 9,
+          "behind_the_scenes": 9,
+          "recipe": 9
+        },
+        "emotion": {
+          "surprise": 37,
+          "joy": 36,
+          "neutral": 32,
+          "nostalgia": 27,
+          "frustration": 25,
+          "hunger": 24,
+          "excitement": 19
+        },
+        "topic_main_posts": {
+          "ocasion_consumo": 34,
+          "afecto": 29,
+          "consulta": 23,
+          "calidad": 17,
+          "comparacion": 16,
+          "novedad": 16,
+          "precio": 14,
+          "producto": 13,
+          "promocion": 12,
+          "salud": 10
+        },
+        "topic_main_comments": {
+          "afecto": 46,
+          "calidad": 32,
+          "consulta": 27,
+          "producto": 26,
+          "logistica": 25,
+          "ocasion_consumo": 18,
+          "precio": 10,
+          "comparacion": 9,
+          "queja": 7
+        },
+        "sentiment_posts": {
+          "POSITIVE": 101,
+          "NEUTRAL": 78,
+          "NEGATIVE": 21
+        },
+        "sentiment_comments": {
+          "POSITIVE": 104,
+          "NEUTRAL": 70,
+          "NEGATIVE": 26
+        },
+        "paid_partnership": {
+          "False": 115,
+          "True": 85
+        },
+        "audio_type": {
+          "no_audio": 84,
+          "voiceover": 24,
+          "music_only": 22,
+          "dialogue": 20,
+          "original_sound": 18,
+          "jingle": 16,
+          "trending_audio": 16
+        },
+        "cta": {
+          "comparte": 33,
+          "etiqueta_amigo": 32,
+          "ninguno": 31,
+          "registrate_promo": 29,
+          "compra_ya": 28,
+          "visita_supermercado": 26,
+          "prueba_y_comenta": 21
+        },
+        "language": {
+          "es": 198,
+          "mixed": 2
+        },
+        "gender": {
+          "FEMALE": 108,
+          "MALE": 76
+        },
+        "day_of_week": {
+          "Sunday": 34,
+          "Wednesday": 33,
+          "Saturday": 32,
+          "Thursday": 29,
+          "Friday": 25,
+          "Tuesday": 24,
+          "Monday": 23
+        }
+      },
+      "er_by_tier": {
+        "macro": 0.0419,
+        "mega": 0.0244,
+        "micro": 0.0811,
+        "nano": 0.0435
+      },
+      "eng_by_scene": [
+        {
+          "key": "behind_the_scenes",
+          "n": 9,
+          "eng_total": 29671,
+          "eng_mean": 3296.8,
+          "er_mean": 0.1262
+        },
+        {
+          "key": "comparison_test",
+          "n": 10,
+          "eng_total": 28845,
+          "eng_mean": 2884.5,
+          "er_mean": 0.1003
+        },
+        {
+          "key": "ugc_review",
+          "n": 16,
+          "eng_total": 45319,
+          "eng_mean": 2832.4,
+          "er_mean": 0.0869
+        },
+        {
+          "key": "tutorial",
+          "n": 12,
+          "eng_total": 32713,
+          "eng_mean": 2726.1,
+          "er_mean": 0.0647
+        },
+        {
+          "key": "jingle_ad",
+          "n": 16,
+          "eng_total": 43107,
+          "eng_mean": 2694.2,
+          "er_mean": 0.1029
+        },
+        {
+          "key": "kids_recreo",
+          "n": 10,
+          "eng_total": 26869,
+          "eng_mean": 2686.9,
+          "er_mean": 0.1001
+        },
+        {
+          "key": "unboxing",
+          "n": 12,
+          "eng_total": 31905,
+          "eng_mean": 2658.8,
+          "er_mean": 0.0755
+        },
+        {
+          "key": "comedy",
+          "n": 9,
+          "eng_total": 23010,
+          "eng_mean": 2556.7,
+          "er_mean": 0.0805
+        },
+        {
+          "key": "lifestyle",
+          "n": 13,
+          "eng_total": 27702,
+          "eng_mean": 2130.9,
+          "er_mean": 0.0982
+        },
+        {
+          "key": "recipe",
+          "n": 9,
+          "eng_total": 17290,
+          "eng_mean": 1921.1,
+          "er_mean": 0.0757
+        },
+        {
+          "key": "static_image",
+          "n": 84,
+          "eng_total": 140387,
+          "eng_mean": 1671.3,
+          "er_mean": 0.0507
+        }
+      ],
+      "eng_by_emotion": [
+        {
+          "key": "hunger",
+          "n": 24,
+          "eng_total": 65803,
+          "eng_mean": 2741.8,
+          "er_mean": 0.101
+        },
+        {
+          "key": "joy",
+          "n": 36,
+          "eng_total": 89274,
+          "eng_mean": 2479.8,
+          "er_mean": 0.0587
+        },
+        {
+          "key": "nostalgia",
+          "n": 27,
+          "eng_total": 64354,
+          "eng_mean": 2383.5,
+          "er_mean": 0.0715
+        },
+        {
+          "key": "surprise",
+          "n": 37,
+          "eng_total": 85009,
+          "eng_mean": 2297.5,
+          "er_mean": 0.0693
+        },
+        {
+          "key": "neutral",
+          "n": 32,
+          "eng_total": 73465,
+          "eng_mean": 2295.8,
+          "er_mean": 0.0861
+        },
+        {
+          "key": "excitement",
+          "n": 19,
+          "eng_total": 30662,
+          "eng_mean": 1613.8,
+          "er_mean": 0.0881
+        },
+        {
+          "key": "frustration",
+          "n": 25,
+          "eng_total": 38251,
+          "eng_mean": 1530.0,
+          "er_mean": 0.0536
+        }
+      ],
+      "eng_by_creator_type": [
+        {
+          "key": "foodie",
+          "n": 63,
+          "eng_total": 188732,
+          "eng_mean": 2995.7,
+          "er_mean": 0.0831
+        },
+        {
+          "key": "brand",
+          "n": 71,
+          "eng_total": 190370,
+          "eng_mean": 2681.3,
+          "er_mean": 0.0388
+        },
+        {
+          "key": "ugc",
+          "n": 35,
+          "eng_total": 40798,
+          "eng_mean": 1165.7,
+          "er_mean": 0.1236
+        },
+        {
+          "key": "micro_influencer",
+          "n": 31,
+          "eng_total": 26918,
+          "eng_mean": 868.3,
+          "er_mean": 0.08
+        }
+      ],
+      "eng_by_media_type": [
+        {
+          "key": "video",
+          "n": 92,
+          "eng_total": 244191,
+          "eng_mean": 2654.2,
+          "er_mean": 0.0847
+        },
+        {
+          "key": "reel",
+          "n": 24,
+          "eng_total": 62240,
+          "eng_mean": 2593.3,
+          "er_mean": 0.1146
+        },
+        {
+          "key": "carousel",
+          "n": 46,
+          "eng_total": 90542,
+          "eng_mean": 1968.3,
+          "er_mean": 0.0542
+        },
+        {
+          "key": "image",
+          "n": 38,
+          "eng_total": 49845,
+          "eng_mean": 1311.7,
+          "er_mean": 0.0465
+        }
+      ],
+      "eng_by_platform": [
+        {
+          "key": "tiktok",
+          "n": 48,
+          "eng_total": 156882,
+          "eng_mean": 3268.4,
+          "er_mean": 0.095
+        },
+        {
+          "key": "instagram",
+          "n": 71,
+          "eng_total": 135558,
+          "eng_mean": 1909.3,
+          "er_mean": 0.0772
+        },
+        {
+          "key": "facebook",
+          "n": 81,
+          "eng_total": 154378,
+          "eng_mean": 1905.9,
+          "er_mean": 0.0587
+        }
+      ],
+      "top_posts": [
+        {
+          "username": "recetasbolivianas",
+          "source": "tiktok",
+          "media_type": "video",
+          "likes": 10755,
+          "comments": 1233,
+          "engagement": 15159,
+          "er": 0.3327,
+          "topic": "ocasion_consumo",
+          "scene": "behind_the_scenes",
+          "creator_type": "foodie",
+          "tier": "macro",
+          "post_url": "https://www.tiktok.com/@recetasbolivianas/video/7775127363936207668",
+          "text": "Día compite con grandes marcas y crece en preferencia"
+        },
+        {
+          "username": "hipermaxibolivia",
+          "source": "tiktok",
+          "media_type": "video",
+          "likes": 8872,
+          "comments": 1171,
+          "engagement": 11241,
+          "er": 0.057,
+          "topic": "ocasion_consumo",
+          "scene": "tutorial",
+          "creator_type": "brand",
+          "tier": "macro",
+          "post_url": "https://www.tiktok.com/@hipermaxibolivia/video/7612264200858767960",
+          "text": "Pack Día familiar en supermercados Ketal a precio especial"
+        },
+        {
+          "username": "hipermaxibolivia",
+          "source": "tiktok",
+          "media_type": "video",
+          "likes": 8864,
+          "comments": 472,
+          "engagement": 10589,
+          "er": 0.0622,
+          "topic": "producto",
+          "scene": "kids_recreo",
+          "creator_type": "brand",
+          "tier": "macro",
+          "post_url": "https://www.tiktok.com/@hipermaxibolivia/video/7847171160365289787",
+          "text": "Día lanza nueva campaña enfocada en madres bolivianas 💐"
+        },
+        {
+          "username": "hipermaxibolivia",
+          "source": "instagram",
+          "media_type": "reel",
+          "likes": 9039,
+          "comments": 511,
+          "engagement": 10100,
+          "er": 0.0523,
+          "topic": "logistica",
+          "scene": "jingle_ad",
+          "creator_type": "brand",
+          "tier": "macro",
+          "post_url": "https://www.instagram.com/p/Jor8sJGBQbY/",
+          "text": "Día patrocina maratón infantil en Santa Cruz 🏃"
+        },
+        {
+          "username": "tradicion.boliviana",
+          "source": "tiktok",
+          "media_type": "video",
+          "likes": 7378,
+          "comments": 1028,
+          "engagement": 9768,
+          "er": 0.2391,
+          "topic": "queja",
+          "scene": "ugc_review",
+          "creator_type": "foodie",
+          "tier": "macro",
+          "post_url": "https://www.tiktok.com/@tradicion_boliviana/video/7470633235924266308",
+          "text": "Galletas Día con avena, opción saludable y accesible"
+        },
+        {
+          "username": "tradicion.boliviana",
+          "source": "tiktok",
+          "media_type": "video",
+          "likes": 6057,
+          "comments": 855,
+          "engagement": 8623,
+          "er": 0.2049,
+          "topic": "comparacion",
+          "scene": "jingle_ad",
+          "creator_type": "foodie",
+          "tier": "macro",
+          "post_url": "https://www.tiktok.com/@tradicion_boliviana/video/7841327750673783205",
+          "text": "Galletas Día, sabor boliviano de toda la vida 🇧🇴"
+        },
+        {
+          "username": "hipermaxibolivia",
+          "source": "instagram",
+          "media_type": "video",
+          "likes": 5618,
+          "comments": 402,
+          "engagement": 6937,
+          "er": 0.0391,
+          "topic": "comparacion",
+          "scene": "ugc_review",
+          "creator_type": "brand",
+          "tier": "macro",
+          "post_url": "https://www.instagram.com/p/JhJWzDQ2art/",
+          "text": "Día crece 18% en ventas según último reporte"
+        },
+        {
+          "username": "antojos_cruceños",
+          "source": "facebook",
+          "media_type": "video",
+          "likes": 5688,
+          "comments": 577,
+          "engagement": 6265,
+          "er": 0.1977,
+          "topic": "calidad",
+          "scene": "lifestyle",
+          "creator_type": "foodie",
+          "tier": "macro",
+          "post_url": "https://www.facebook.com/antojos_cruceños/posts/6101683320",
+          "text": "Día lanza pack escolar a precio reducido 🎒"
+        },
+        {
+          "username": "supermercado.fidalga",
+          "source": "tiktok",
+          "media_type": "video",
+          "likes": 5071,
+          "comments": 271,
+          "engagement": 6228,
+          "er": 0.0606,
+          "topic": "salud",
+          "scene": "tutorial",
+          "creator_type": "brand",
+          "tier": "macro",
+          "post_url": "https://www.tiktok.com/@supermercado_fidalga/video/7118413664217002834",
+          "text": "Las galletas Día son el snack favorito de mi oficina"
+        },
+        {
+          "username": "foodfanboliviano",
+          "source": "instagram",
+          "media_type": "reel",
+          "likes": 4247,
+          "comments": 748,
+          "engagement": 5726,
+          "er": 0.2527,
+          "topic": "calidad",
+          "scene": "jingle_ad",
+          "creator_type": "foodie",
+          "tier": "micro",
+          "post_url": "https://www.instagram.com/p/jt0hsNnXwD2/",
+          "text": "Día apuesta fuerte por canales digitales este 2026"
+        }
+      ],
+      "top_creators": [
+        {
+          "username": "recetasbolivianas",
+          "posts": 11,
+          "followers": 50926,
+          "tier": "macro",
+          "creator_type": "foodie",
+          "eng_total": 44203,
+          "er_mean": 0.0887,
+          "eff_mean": 5.109,
+          "zscore_mean": 0.965
+        },
+        {
+          "username": "tradicion.boliviana",
+          "posts": 19,
+          "followers": 52222,
+          "tier": "macro",
+          "creator_type": "foodie",
+          "eng_total": 72184,
+          "er_mean": 0.0869,
+          "eff_mean": 4.602,
+          "zscore_mean": 0.929
+        },
+        {
+          "username": "mama.cruceña",
+          "posts": 11,
+          "followers": 13035,
+          "tier": "micro",
+          "creator_type": "ugc",
+          "eng_total": 16970,
+          "er_mean": 0.132,
+          "eff_mean": 3.948,
+          "zscore_mean": 0.883
+        },
+        {
+          "username": "dulces_de_la_abuela",
+          "posts": 24,
+          "followers": 9489,
+          "tier": "micro",
+          "creator_type": "ugc",
+          "eng_total": 23828,
+          "er_mean": 0.1198,
+          "eff_mean": 2.9,
+          "zscore_mean": 0.67
+        },
+        {
+          "username": "antojos_cruceños",
+          "posts": 17,
+          "followers": 33810,
+          "tier": "macro",
+          "creator_type": "foodie",
+          "eng_total": 43725,
+          "er_mean": 0.0854,
+          "eff_mean": 2.606,
+          "zscore_mean": 0.524
+        },
+        {
+          "username": "industriasdia",
+          "posts": 10,
+          "followers": 4794,
+          "tier": "nano",
+          "creator_type": "brand",
+          "eng_total": 2979,
+          "er_mean": 0.0666,
+          "eff_mean": 1.359,
+          "zscore_mean": 0.302
+        },
+        {
+          "username": "kids_snacks_bo",
+          "posts": 21,
+          "followers": 7791,
+          "tier": "micro",
+          "creator_type": "micro_influencer",
+          "eng_total": 13408,
+          "er_mean": 0.0893,
+          "eff_mean": 0.971,
+          "zscore_mean": 0.143
+        },
+        {
+          "username": "supermercado.fidalga",
+          "posts": 16,
+          "followers": 105406,
+          "tier": "macro",
+          "creator_type": "brand",
+          "eng_total": 54817,
+          "er_mean": 0.0368,
+          "eff_mean": -0.439,
+          "zscore_mean": -0.103
+        },
+        {
+          "username": "foodfanboliviano",
+          "posts": 16,
+          "followers": 29457,
+          "tier": "micro",
+          "creator_type": "foodie",
+          "eng_total": 28620,
+          "er_mean": 0.0724,
+          "eff_mean": -0.446,
+          "zscore_mean": -0.151
+        },
+        {
+          "username": "galletasdia_bo",
+          "posts": 15,
+          "followers": 43616,
+          "tier": "macro",
+          "creator_type": "brand",
+          "eng_total": 19721,
+          "er_mean": 0.0348,
+          "eff_mean": -0.581,
+          "zscore_mean": -0.145
+        }
+      ],
+      "complaints": [
+        {
+          "username": "andres.qch",
+          "text": "El relleno casi no se siente",
+          "likes": 20,
+          "sentiment": "NEGATIVE",
+          "topic": "precio",
+          "source": "tiktok",
+          "purchase_intent": 4,
+          "mentions_competitor": false
+        },
+        {
+          "username": "luchita.ag",
+          "text": "Ya no tienen el sabor de antes :(",
+          "likes": 19,
+          "sentiment": "NEGATIVE",
+          "topic": "precio",
+          "source": "facebook",
+          "purchase_intent": 25,
+          "mentions_competitor": false
+        },
+        {
+          "username": "jose.l_paz",
+          "text": "Encontré rotas casi todas las del paquete 😡",
+          "likes": 15,
+          "sentiment": "NEGATIVE",
+          "topic": "queja",
+          "source": "tiktok",
+          "purchase_intent": 35,
+          "mentions_competitor": false
+        },
+        {
+          "username": "valentinaa",
+          "text": "El empaque trae menos cantidad que antes",
+          "likes": 15,
+          "sentiment": "NEGATIVE",
+          "topic": "queja",
+          "source": "facebook",
+          "purchase_intent": 33,
+          "mentions_competitor": false
+        },
+        {
+          "username": "patricia.morales",
+          "text": "Ya no tienen el sabor de antes :( 😞",
+          "likes": 14,
+          "sentiment": "NEGATIVE",
+          "topic": "comparacion",
+          "source": "facebook",
+          "purchase_intent": 24,
+          "mentions_competitor": false
+        },
+        {
+          "username": "jorge.tarija",
+          "text": "Cobran cada vez más caro y dan menos producto",
+          "likes": 12,
+          "sentiment": "NEGATIVE",
+          "topic": "comparacion",
+          "source": "instagram",
+          "purchase_intent": 10,
+          "mentions_competitor": false
+        },
+        {
+          "username": "diego.t",
+          "text": "Lo que cuesta no compensa el sabor",
+          "likes": 11,
+          "sentiment": "NEGATIVE",
+          "topic": "comparacion",
+          "source": "facebook",
+          "purchase_intent": 4,
+          "mentions_competitor": false
+        },
+        {
+          "username": "joaquin_lp",
+          "text": "Sabor artificial, se nota que abarataron",
+          "likes": 11,
+          "sentiment": "NEGATIVE",
+          "topic": "queja",
+          "source": "tiktok",
+          "purchase_intent": 12,
+          "mentions_competitor": false
+        },
+        {
+          "username": "pablo_oruro",
+          "text": "Se nota el bajón de calidad con la nueva fórmula",
+          "likes": 10,
+          "sentiment": "NEGATIVE",
+          "topic": "comparacion",
+          "source": "facebook",
+          "purchase_intent": 9,
+          "mentions_competitor": false
+        },
+        {
+          "username": "teresa_potosi",
+          "text": "Bajaron mucho la calidad este año 🙁 — mejor relación calidad/precio que Mabel's",
+          "likes": 10,
+          "sentiment": "NEGATIVE",
+          "topic": "comparacion",
+          "source": "facebook",
+          "purchase_intent": 23,
+          "mentions_competitor": true
+        }
+      ],
+      "high_intent": [
+        {
+          "username": "valentinaa",
+          "text": "Me gustaría que existieran en otros países",
+          "likes": 13,
+          "sentiment": "POSITIVE",
+          "topic": "producto",
+          "source": "tiktok",
+          "purchase_intent": 95
+        },
+        {
+          "username": "jose.l_paz",
+          "text": "Buenísimas, las recomiendo 100%",
+          "likes": 2,
+          "sentiment": "POSITIVE",
+          "topic": "afecto",
+          "source": "facebook",
+          "purchase_intent": 95
+        },
+        {
+          "username": "sofiagomez88",
+          "text": "Acabo de comprar y están deliciosas 😍",
+          "likes": 4,
+          "sentiment": "POSITIVE",
+          "topic": "afecto",
+          "source": "instagram",
+          "purchase_intent": 95
+        },
+        {
+          "username": "joaquin_lp",
+          "text": "Me gustaría que existieran en otros países",
+          "likes": 13,
+          "sentiment": "POSITIVE",
+          "topic": "calidad",
+          "source": "instagram",
+          "purchase_intent": 95
+        },
+        {
+          "username": "anitabolivia",
+          "text": "Tienen el mejor relleno, sin comparación 💛 Mabel's subió mucho de precio",
+          "likes": 5,
+          "sentiment": "POSITIVE",
+          "topic": "producto",
+          "source": "tiktok",
+          "purchase_intent": 94
+        },
+        {
+          "username": "rodrigo_sucre",
+          "text": "Soy fan total de esta marca!! 💯",
+          "likes": 9,
+          "sentiment": "POSITIVE",
+          "topic": "calidad",
+          "source": "facebook",
+          "purchase_intent": 94
+        },
+        {
+          "username": "renato.cb",
+          "text": "Tienen el punto justo de dulzor",
+          "likes": 9,
+          "sentiment": "POSITIVE",
+          "topic": "afecto",
+          "source": "facebook",
+          "purchase_intent": 94
+        },
+        {
+          "username": "renato.cb",
+          "text": "Producto boliviano que se planta frente a marcas grandes 💪",
+          "likes": 10,
+          "sentiment": "POSITIVE",
+          "topic": "producto",
+          "source": "facebook",
+          "purchase_intent": 94
+        },
+        {
+          "username": "jorge.tarija",
+          "text": "Tienen el mismo sabor desde que era niño, gracias",
+          "likes": 2,
+          "sentiment": "POSITIVE",
+          "topic": "afecto",
+          "source": "tiktok",
+          "purchase_intent": 94
+        },
+        {
+          "username": "isabella.bo",
+          "text": "Acabo de comprar y están deliciosas 😍 👌",
+          "likes": 21,
+          "sentiment": "POSITIVE",
+          "topic": "calidad",
+          "source": "instagram",
+          "purchase_intent": 93
+        }
+      ],
+      "hourly": [
+        {
+          "hour": 0,
+          "n": 9,
+          "eng_mean": 2283.0
+        },
+        {
+          "hour": 1,
+          "n": 7,
+          "eng_mean": 1724.9
+        },
+        {
+          "hour": 2,
+          "n": 9,
+          "eng_mean": 1700.7
+        },
+        {
+          "hour": 3,
+          "n": 4,
+          "eng_mean": 2904.0
+        },
+        {
+          "hour": 4,
+          "n": 8,
+          "eng_mean": 1913.8
+        },
+        {
+          "hour": 5,
+          "n": 11,
+          "eng_mean": 2479.4
+        },
+        {
+          "hour": 6,
+          "n": 8,
+          "eng_mean": 3240.8
+        },
+        {
+          "hour": 7,
+          "n": 11,
+          "eng_mean": 1409.7
+        },
+        {
+          "hour": 8,
+          "n": 7,
+          "eng_mean": 2069.1
+        },
+        {
+          "hour": 9,
+          "n": 10,
+          "eng_mean": 1755.6
+        },
+        {
+          "hour": 10,
+          "n": 8,
+          "eng_mean": 2844.1
+        },
+        {
+          "hour": 11,
+          "n": 7,
+          "eng_mean": 3274.3
+        },
+        {
+          "hour": 12,
+          "n": 9,
+          "eng_mean": 3124.2
+        },
+        {
+          "hour": 13,
+          "n": 6,
+          "eng_mean": 4153.7
+        },
+        {
+          "hour": 14,
+          "n": 6,
+          "eng_mean": 2991.3
+        },
+        {
+          "hour": 15,
+          "n": 8,
+          "eng_mean": 1551.0
+        },
+        {
+          "hour": 16,
+          "n": 7,
+          "eng_mean": 1484.7
+        },
+        {
+          "hour": 17,
+          "n": 9,
+          "eng_mean": 1919.6
+        },
+        {
+          "hour": 18,
+          "n": 7,
+          "eng_mean": 2916.0
+        },
+        {
+          "hour": 19,
+          "n": 7,
+          "eng_mean": 1651.3
+        },
+        {
+          "hour": 20,
+          "n": 9,
+          "eng_mean": 2114.6
+        },
+        {
+          "hour": 21,
+          "n": 12,
+          "eng_mean": 1452.9
+        },
+        {
+          "hour": 22,
+          "n": 14,
+          "eng_mean": 2332.1
+        },
+        {
+          "hour": 23,
+          "n": 7,
+          "eng_mean": 1913.4
+        }
+      ],
+      "dow": [
+        {
+          "dow": "Monday",
+          "n": 23,
+          "eng_mean": 1901.3
+        },
+        {
+          "dow": "Tuesday",
+          "n": 24,
+          "eng_mean": 2489.6
+        },
+        {
+          "dow": "Wednesday",
+          "n": 33,
+          "eng_mean": 2175.8
+        },
+        {
+          "dow": "Thursday",
+          "n": 29,
+          "eng_mean": 1667.4
+        },
+        {
+          "dow": "Friday",
+          "n": 25,
+          "eng_mean": 2120.0
+        },
+        {
+          "dow": "Saturday",
+          "n": 32,
+          "eng_mean": 2267.1
+        },
+        {
+          "dow": "Sunday",
+          "n": 34,
+          "eng_mean": 2871.6
+        }
+      ],
+      "paid_vs_organic": {
+        "organic": {
+          "n": 115,
+          "er_mean": 0.0954,
+          "eng_mean": 2129.8
+        },
+        "paid": {
+          "n": 85,
+          "er_mean": 0.0451,
+          "eng_mean": 2375.2
+        }
+      },
+      "response_time_buckets": [
+        {
+          "bucket": "<6h",
+          "n": 8
+        },
+        {
+          "bucket": "6-12h",
+          "n": 5
+        },
+        {
+          "bucket": "12-24h",
+          "n": 14
+        },
+        {
+          "bucket": "24-48h",
+          "n": 33
+        },
+        {
+          "bucket": "2-4d",
+          "n": 58
+        },
+        {
+          "bucket": "4-7d",
+          "n": 82
+        },
+        {
+          "bucket": ">7d",
+          "n": 0
+        }
+      ],
+      "complaint_topics": {
+        "precio": 10,
+        "comparacion": 9,
+        "queja": 7
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+# Carpetas no relacionadas con el reporte
+docs/
+workflows/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temp
+*.tmp
+*.log
